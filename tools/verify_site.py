@@ -4,7 +4,7 @@
 Standard library only. Every mode is independent and combinable; ``--strict``
 runs all of them and prints a single summary line:
 
-    OK pages=11 tables=9 rows=833 manifest=13 checksums=19 lang=en errors=0
+    OK pages=11 tables=9 rows=833 manifest=32 checksums=38 lang=en errors=0
 
 Exit status is non-zero when any check fails.
 """

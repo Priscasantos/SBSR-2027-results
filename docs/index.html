@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SBSR 2027 — PAM/IBGE and MapBiomas crop area by Brazilian biome, 2020–2025</title>
-<meta name="description" content="Crop-area estimates for Brazil's six biomes, 2020–2025: PAM/IBGE municipal statistics allocated by areal weighting, compared with MapBiomas Collection 11 crop classes, with tables, metadata and the article figures.">
+<meta name="description" content="Crop-area estimates for Brazil's six biomes, 2020–2025: PAM/IBGE municipal statistics allocated by areal weighting, compared with MapBiomas Collection 11 crop classes, with tables, metadata and twelve figures, including the paper's three figures.">
 <link rel="stylesheet" href="estilo.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SBSR 2027 supporting data">
 <meta property="og:url" content="https://priscasantos.github.io/SBSR-2027-results/">
 <meta property="og:title" content="PAM/IBGE and MapBiomas crop area across Brazil's six biomes, 2020–2025">
-<meta property="og:description" content="Two independent estimates of Brazil's crop area, biome by biome, published side by side with their tables, metadata and figures.">
+<meta property="og:description" content="Two independent estimates of Brazil's crop area, biome by biome, published side by side with their tables, metadata and twelve figures.">
 <meta property="og:locale" content="en">
 <meta property="og:image" content="https://priscasantos.github.io/SBSR-2027-results/figuras/figC02b_niveis_com_gap_Mha-1600.png">
 <meta property="og:image:alt" content="PAM and MapBiomas crop area by biome, 2020–2025, with the gap between the two series in Mha.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="PAM/IBGE and MapBiomas crop area across Brazil's six biomes, 2020–2025">
-<meta name="twitter:description" content="Two independent estimates of Brazil's crop area, biome by biome, published side by side with their tables, metadata and figures.">
+<meta name="twitter:description" content="Two independent estimates of Brazil's crop area, biome by biome, published side by side with their tables, metadata and twelve figures.">
 <meta name="twitter:image" content="https://priscasantos.github.io/SBSR-2027-results/figuras/figC02b_niveis_com_gap_Mha-1600.png">
 </head>
 <body>
@@ -28,9 +28,10 @@
     <p class="lead">Two independent estimates of the land Brazil devotes to crops,
     published side by side: municipal PAM statistics allocated to the six biomes
     by areal weighting, and MapBiomas Collection 11 30 m crop classes. This page
-    carries the tables, the JSON metadata and the two figures behind the SBSR
-    2027 paper.</p>
-    <p class="resumo">9 tables · 833 data rows · 6 metadata files · 2 figures ·
+    carries the tables, the JSON metadata and twelve figures: Figures 1–3 are
+    the figures of the SBSR 2027 paper, and Figures 4–12 are supplementary
+    figures published for reuse.</p>
+    <p class="resumo">9 tables · 833 data rows · 6 metadata files · 12 figures ·
     consolidated 30 November 2026</p>
   </div>
 </header>
@@ -65,6 +66,25 @@
     much of the municipality's area falls in each biome. The earlier centroid
     assignment — one biome per municipality, taken from the municipal centroid —
     is a legacy path and is not used in any table or figure published here.</p>
+
+    <div class="figuras">
+
+      <figure class="figura figura-estreita" id="fig1">
+        <picture>
+          <source type="image/png"
+            srcset="figuras/fig01_workflow-400.png 400w"
+            sizes="(max-width: 472px) calc(100vw - 72px), 400px">
+          <img src="figuras/fig01_workflow-400.png" width="400" height="400"
+            loading="lazy" decoding="async"
+            alt="Flowchart of the study's methodology, showing the sequence of data sources and processing steps used to derive biome-level crop-area estimates from SIDRA/PAM municipal statistics and MapBiomas Collection 11 crop classes.">
+        </picture>
+        <figcaption><strong>Figure 1.</strong> Flowchart of the study's
+        methodology workflow, summarizing how SIDRA/PAM municipal crop
+        statistics and MapBiomas Collection 11 crop classes are processed into
+        the biome-level estimates analyzed in the paper.</figcaption>
+      </figure>
+
+    </div>
   </div>
 </section>
 
@@ -88,10 +108,87 @@
     away. Every page reports its row and column count; the CSV header keeps the
     original field names.</p>
 
+    <h3>PAM/IBGE (SIDRA table 5457) — 6 tables</h3>
+    <p>Municipal crop statistics for 2000–2025, allocated to the six biomes by
+    areal weighting. The comparison against MapBiomas and the ratio table cover
+    2020–2025.</p>
+
+    <div class="cartoes">
+
+      <article class="cartao">
+        <h3><a href="tabelas/pam-biome-series-2000-2025-csv.html">PAM crop area by biome, 2000–2025</a></h3>
+        <p>Planted and harvested area per biome, in hectares and Mha, with a
+        Brazil row per year that sums the six biomes.</p>
+        <p class="cartao-meta">182 rows · 8 columns · 2000–2025</p>
+        <div class="acoes">
+          <a class="botao" href="tabelas/pam-biome-series-2000-2025-csv.html">View table</a>
+          <a href="dados/sidra/pam_biome_series_2000_2025.csv">Raw CSV</a>
+        </div>
+      </article>
+
+      <article class="cartao">
+        <h3><a href="tabelas/pam-mb-comparison-2020-2025-csv.html">PAM vs MapBiomas crop area, 2020–2025</a></h3>
+        <p>Both sources for seven territories and six years, with the
+        PAM/MapBiomas ratio, the excess of PAM over MapBiomas and both series
+        indexed to 2020 = 100.</p>
+        <p class="cartao-meta">42 rows · 10 columns · 2020–2025</p>
+        <div class="acoes">
+          <a class="botao" href="tabelas/pam-mb-comparison-2020-2025-csv.html">View table</a>
+          <a href="dados/sidra/pam_mb_comparison_2020_2025.csv">Raw CSV</a>
+        </div>
+      </article>
+
+      <article class="cartao">
+        <h3><a href="tabelas/sensitivity-series-by-biome-csv.html">Planted vs harvested area by biome</a></h3>
+        <p>The two PAM variables side by side in Mha, with their absolute and
+        relative difference, 2000–2025.</p>
+        <p class="cartao-meta">182 rows · 6 columns · 2000–2025</p>
+        <div class="acoes">
+          <a class="botao" href="tabelas/sensitivity-series-by-biome-csv.html">View table</a>
+          <a href="dados/sidra/sensitivity_series_by_biome.csv">Raw CSV</a>
+        </div>
+      </article>
+
+      <article class="cartao">
+        <h3><a href="tabelas/sensitivity-gap-by-year-csv.html">Planted minus harvested gap</a></h3>
+        <p>The same difference expressed in hectares and as a percentage of
+        planted area, nationally and by biome, 2000–2025.</p>
+        <p class="cartao-meta">182 rows · 4 columns · 2000–2025</p>
+        <div class="acoes">
+          <a class="botao" href="tabelas/sensitivity-gap-by-year-csv.html">View table</a>
+          <a href="dados/sidra/sensitivity_gap_by_year.csv">Raw CSV</a>
+        </div>
+      </article>
+
+      <article class="cartao">
+        <h3><a href="tabelas/sensitivity-ratio-planted-harvested-csv.html">Ratio sensitivity: planted vs harvested</a></h3>
+        <p>The PAM/MapBiomas ratio computed twice — with planted and with
+        harvested area — plus the shift between the two, 2020–2025.</p>
+        <p class="cartao-meta">42 rows · 6 columns · 2020–2025</p>
+        <div class="acoes">
+          <a class="botao" href="tabelas/sensitivity-ratio-planted-harvested-csv.html">View table</a>
+          <a href="dados/sidra/sensitivity_ratio_planted_harvested.csv">Raw CSV</a>
+        </div>
+      </article>
+
+      <article class="cartao">
+        <h3><a href="tabelas/sensitivity-municipal-equality-csv.html">Municipal parity, 2000–2025</a></h3>
+        <p>How many municipalities report identical planted and harvested area
+        each year, and what share of municipalities and of planted area they
+        represent.</p>
+        <p class="cartao-meta">26 rows · 8 columns · 2000–2025</p>
+        <div class="acoes">
+          <a class="botao" href="tabelas/sensitivity-municipal-equality-csv.html">View table</a>
+          <a href="dados/sidra/sensitivity_municipal_equality.csv">Raw CSV</a>
+        </div>
+      </article>
+
+    </div>
     <h3>MapBiomas Collection 11 — 3 tables and 6 metadata files</h3>
     <p>Crop classes 19 (temporary) and 36 (perennial) — synthetic classes that
     group nine crop codes of the original legend — measured on the 30 m Brazil
     Albers grid (EPSG:10857), 2020–2025.</p>
+
     <div class="cartoes">
 
       <article class="cartao">
@@ -177,89 +274,17 @@
       </li>
     </ul>
 
-    <h3>PAM/IBGE (SIDRA table 5457) — 6 tables</h3>
-    <p>Municipal crop statistics for 2000–2025, allocated to the six biomes by
-    areal weighting. The comparison against MapBiomas and the ratio table cover
-    2020–2025.</p>
-    <div class="cartoes">
-
-      <article class="cartao">
-        <h3><a href="tabelas/pam-biome-series-2000-2025-csv.html">PAM crop area by biome, 2000–2025</a></h3>
-        <p>Planted and harvested area per biome, in hectares and Mha, with a
-        Brazil row per year that sums the six biomes.</p>
-        <p class="cartao-meta">182 rows · 8 columns · 2000–2025</p>
-        <div class="acoes">
-          <a class="botao" href="tabelas/pam-biome-series-2000-2025-csv.html">View table</a>
-          <a href="dados/sidra/pam_biome_series_2000_2025.csv">Raw CSV</a>
-        </div>
-      </article>
-
-      <article class="cartao">
-        <h3><a href="tabelas/pam-mb-comparison-2020-2025-csv.html">PAM vs MapBiomas crop area, 2020–2025</a></h3>
-        <p>Both sources for seven territories and six years, with the
-        PAM/MapBiomas ratio, the excess of PAM over MapBiomas and both series
-        indexed to 2020 = 100.</p>
-        <p class="cartao-meta">42 rows · 10 columns · 2020–2025</p>
-        <div class="acoes">
-          <a class="botao" href="tabelas/pam-mb-comparison-2020-2025-csv.html">View table</a>
-          <a href="dados/sidra/pam_mb_comparison_2020_2025.csv">Raw CSV</a>
-        </div>
-      </article>
-
-      <article class="cartao">
-        <h3><a href="tabelas/sensitivity-series-by-biome-csv.html">Planted vs harvested area by biome</a></h3>
-        <p>The two PAM variables side by side in Mha, with their absolute and
-        relative difference, 2000–2025.</p>
-        <p class="cartao-meta">182 rows · 6 columns · 2000–2025</p>
-        <div class="acoes">
-          <a class="botao" href="tabelas/sensitivity-series-by-biome-csv.html">View table</a>
-          <a href="dados/sidra/sensitivity_series_by_biome.csv">Raw CSV</a>
-        </div>
-      </article>
-
-      <article class="cartao">
-        <h3><a href="tabelas/sensitivity-gap-by-year-csv.html">Planted minus harvested gap</a></h3>
-        <p>The same difference expressed in hectares and as a percentage of
-        planted area, nationally and by biome, 2000–2025.</p>
-        <p class="cartao-meta">182 rows · 4 columns · 2000–2025</p>
-        <div class="acoes">
-          <a class="botao" href="tabelas/sensitivity-gap-by-year-csv.html">View table</a>
-          <a href="dados/sidra/sensitivity_gap_by_year.csv">Raw CSV</a>
-        </div>
-      </article>
-
-      <article class="cartao">
-        <h3><a href="tabelas/sensitivity-ratio-planted-harvested-csv.html">Ratio sensitivity: planted vs harvested</a></h3>
-        <p>The PAM/MapBiomas ratio computed twice — with planted and with
-        harvested area — plus the shift between the two, 2020–2025.</p>
-        <p class="cartao-meta">42 rows · 6 columns · 2020–2025</p>
-        <div class="acoes">
-          <a class="botao" href="tabelas/sensitivity-ratio-planted-harvested-csv.html">View table</a>
-          <a href="dados/sidra/sensitivity_ratio_planted_harvested.csv">Raw CSV</a>
-        </div>
-      </article>
-
-      <article class="cartao">
-        <h3><a href="tabelas/sensitivity-municipal-equality-csv.html">Municipal parity, 2000–2025</a></h3>
-        <p>How many municipalities report identical planted and harvested area
-        each year, and what share of municipalities and of planted area they
-        represent.</p>
-        <p class="cartao-meta">26 rows · 8 columns · 2000–2025</p>
-        <div class="acoes">
-          <a class="botao" href="tabelas/sensitivity-municipal-equality-csv.html">View table</a>
-          <a href="dados/sidra/sensitivity_municipal_equality.csv">Raw CSV</a>
-        </div>
-      </article>
-
-    </div>
   </div>
 </section>
 
 <section id="figures">
   <div class="container">
     <h2>Figures</h2>
-    <p>Both figures appear in the paper. Each is served as a responsive PNG and
-    as a vector PDF.</p>
+    <p>Figures 1–3 appear in the SBSR 2027 paper — Figure 1 is the methodology
+    flowchart and Figures 2 and 3 are the results figures. Figures 4–12 are
+    supplementary figures published for reuse: Figures 4–8 are shown here,
+    and Figures 9–12 sit in the sensitivity section. Every figure is served as
+    a responsive PNG, and all but Figure 1 also as a vector PDF.</p>
     <div class="figuras">
 
       <figure class="figura" id="fig2">
@@ -300,6 +325,109 @@
       </figure>
 
     </div>
+
+    <div class="figuras">
+
+      <figure class="figura" id="fig4">
+        <picture>
+          <source type="image/png"
+            srcset="figuras/fig04_pam_by_biome-400.png 400w, figuras/fig04_pam_by_biome-800.png 800w, figuras/fig04_pam_by_biome-1600.png 1600w"
+            sizes="(max-width: 1160px) calc(100vw - 72px), 1088px">
+          <img src="figuras/fig04_pam_by_biome-1600.png" width="1600" height="926"
+            loading="lazy" decoding="async"
+            alt="Six small-multiple panels, one per Brazilian biome, showing PAM planted area as a solid line with small filled markers and harvested area as a dashed line with open markers, both in the biome's colour, from 2020 to 2025 in million hectares; the series nearly coincide, and each panel reports the 2020–2025 change in planted area.">
+        </picture>
+        <figcaption><strong>Figure 4.</strong> PAM/IBGE planted and harvested
+        crop area by biome, 2020–2025, in million hectares. Each panel has its
+        own vertical scale, and the annotation gives the 2020→2025 change in
+        planted area.
+        <a href="figuras/fig04_pam_by_biome.pdf">Download vector PDF</a>
+        · <a href="tabelas/pam-biome-series-2000-2025-csv.html">Data</a></figcaption>
+      </figure>
+
+    </div>
+
+    <div class="figuras">
+
+      <figure class="figura" id="fig5">
+        <picture>
+          <source type="image/png"
+            srcset="figuras/fig05_mb_composition-400.png 400w, figuras/fig05_mb_composition-800.png 800w, figuras/fig05_mb_composition-1600.png 1600w"
+            sizes="(max-width: 1160px) calc(100vw - 72px), 1088px">
+          <img src="figuras/fig05_mb_composition-1600.png" width="1600" height="775"
+            loading="lazy" decoding="async"
+            alt="Two stacked-area panels covering 2020–2025: the left shows MapBiomas cropland area by biome in million hectares; the right shows the same six biomes as percentages of the national total. A footnote gives the Pantanal's area and share because it is too thin to see.">
+        </picture>
+        <figcaption><strong>Figure 5.</strong> MapBiomas Collection 11 cropland
+        area by biome, 2020–2025: (a) stacked area in million hectares and
+        (b) each biome's share of the national total in percent. Pantanal is too
+        small to appear at this scale and is identified in a footnote.
+        <a href="figuras/fig05_mb_composition.pdf">Download vector PDF</a>
+        · <a href="tabelas/areas-por-bioma-2020-2025-csv.html">Data</a></figcaption>
+      </figure>
+
+    </div>
+
+    <div class="figuras">
+
+      <figure class="figura" id="fig6">
+        <picture>
+          <source type="image/png"
+            srcset="figuras/fig06_mb_small_multiples-400.png 400w, figuras/fig06_mb_small_multiples-800.png 800w, figuras/fig06_mb_small_multiples-1600.png 1600w"
+            sizes="(max-width: 1160px) calc(100vw - 72px), 1088px">
+          <img src="figuras/fig06_mb_small_multiples-1600.png" width="1600" height="851"
+            loading="lazy" decoding="async"
+            alt="Six small-multiple panels showing MapBiomas Collection 11 cropland area for each Brazilian biome from 2020 to 2025 in million hectares, with a dashed 2020 reference line and the 2020–2025 percentage change annotated in each panel.">
+        </picture>
+        <figcaption><strong>Figure 6.</strong> MapBiomas cropland area by biome,
+        2020–2025, in million hectares, as six small multiples with independent
+        vertical scales; each panel annotates the 2020→2025 percentage change.
+        <a href="figuras/fig06_mb_small_multiples.pdf">Download vector PDF</a>
+        · <a href="tabelas/areas-por-bioma-2020-2025-csv.html">Data</a></figcaption>
+      </figure>
+
+    </div>
+
+    <div class="figuras">
+
+      <figure class="figura" id="fig7">
+        <picture>
+          <source type="image/png"
+            srcset="figuras/fig07_comparison_index-400.png 400w, figuras/fig07_comparison_index-800.png 800w, figuras/fig07_comparison_index-1600.png 1600w"
+            sizes="(max-width: 1160px) calc(100vw - 72px), 1088px">
+          <img src="figuras/fig07_comparison_index-1600.png" width="1600" height="945"
+            loading="lazy" decoding="async"
+            alt="Six small-multiple panels showing two indices (2020 = 100) from 2020 to 2025 — one for PAM planted area and one for MapBiomas crop area — with the 2025 value labelled for each series.">
+        </picture>
+        <figcaption><strong>Figure 7.</strong> PAM planted-area and MapBiomas
+        crop-area indices by biome, 2020–2025, with 2020 = 100; the 2025
+        endpoint of each series is labelled.
+        <a href="figuras/fig07_comparison_index.pdf">Download vector PDF</a>
+        · <a href="tabelas/pam-mb-comparison-2020-2025-csv.html">Data</a></figcaption>
+      </figure>
+
+    </div>
+
+    <div class="figuras">
+
+      <figure class="figura" id="fig8">
+        <picture>
+          <source type="image/png"
+            srcset="figuras/fig08_gap_and_drift-400.png 400w, figuras/fig08_gap_and_drift-800.png 800w, figuras/fig08_gap_and_drift-1600.png 1600w"
+            sizes="(max-width: 1160px) calc(100vw - 72px), 1088px">
+          <img src="figuras/fig08_gap_and_drift-1600.png" width="1600" height="660"
+            loading="lazy" decoding="async"
+            alt="Two-panel figure: (a) stacked bars from 2020 to 2025 showing each biome's contribution to the national PAM minus MapBiomas gap in million hectares, with a small inset for the Pampa's negative 2020–2021 values; (b) one dumbbell per biome connecting its 2020 and 2025 PAM/MapBiomas ratio on a log scale, with arrows showing the direction of drift.">
+        </picture>
+        <figcaption><strong>Figure 8.</strong> PAM−MapBiomas gap decomposed by
+        biome as stacked bars in million hectares (a), with an inset expanding
+        the Pampa's negative 2020–2021 segment, and the 2020→2025 drift of the
+        PAM/MapBiomas ratio as a dumbbell on a log scale (b).
+        <a href="figuras/fig08_gap_and_drift.pdf">Download vector PDF</a>
+        · <a href="tabelas/pam-mb-comparison-2020-2025-csv.html">Data</a></figcaption>
+      </figure>
+
+    </div>
   </div>
 </section>
 
@@ -317,9 +445,50 @@
     by 0.70% in 2025 and by 0.69% accumulated over 2020–2025. On a base of 83 to
     101 Mha, the gap peaks at 869,744 ha in absolute terms in 2024 and at 0.96%
     in relative terms in 2021 (830,850 ha).</p>
-    <p>The difference is local rather than general. In 75–86% of the roughly
+    <p>The difference is local rather than general. In 67.6–86.2% of the roughly
     5,500 municipalities with valid data in a given year the two values are
-    identical, and those municipalities hold 69–89% of the planted area.</p>
+    identical, and those municipalities hold 54.9–89.5% of the planted area.</p>
+
+    <div class="figuras">
+
+      <figure class="figura" id="fig9">
+        <picture>
+          <source type="image/png"
+            srcset="figuras/fig09_planted_vs_harvested-400.png 400w, figuras/fig09_planted_vs_harvested-800.png 800w, figuras/fig09_planted_vs_harvested-1600.png 1600w"
+            sizes="(max-width: 1160px) calc(100vw - 72px), 1088px">
+          <img src="figuras/fig09_planted_vs_harvested-1600.png" width="1600" height="1558"
+            loading="lazy" decoding="async"
+            alt="Seven small-multiple panels, one per biome plus Brazil, showing PAM planted area (solid blue) and harvested area (dashed orange) from 2000 to 2025 in million hectares; the two series nearly coincide in every panel.">
+        </picture>
+        <figcaption><strong>Figure 9.</strong> PAM planted and harvested crop
+        area by biome and for Brazil, 2000–2025, in million hectares; each panel
+        has its own vertical scale.
+        <a href="figuras/fig09_planted_vs_harvested.pdf">Download vector PDF</a>
+        · <a href="tabelas/sensitivity-series-by-biome-csv.html">Data</a></figcaption>
+      </figure>
+
+    </div>
+
+    <div class="figuras">
+
+      <figure class="figura" id="fig10">
+        <picture>
+          <source type="image/png"
+            srcset="figuras/fig10_gap_pct_by_biome-400.png 400w, figuras/fig10_gap_pct_by_biome-800.png 800w, figuras/fig10_gap_pct_by_biome-1600.png 1600w"
+            sizes="(max-width: 1160px) calc(100vw - 72px), 1088px">
+          <img src="figuras/fig10_gap_pct_by_biome-1600.png" width="1600" height="1565"
+            loading="lazy" decoding="async"
+            alt="Seven small-multiple panels showing the planted-minus-harvested gap as a percentage of planted area from 2000 to 2025 on a common 0–27% axis; the Caatinga, drawn in red, peaks at 24.84% in 2012 and ends at 13.14% in 2025, while the other biomes stay near the bottom of the scale.">
+        </picture>
+        <figcaption><strong>Figure 10.</strong> Planted minus harvested area as a
+        percentage of planted area by biome and for Brazil, 2000–2025, on a
+        shared 0–27% scale; the Caatinga is highlighted, reaching 24.84% in 2012
+        and 13.14% in 2025.
+        <a href="figuras/fig10_gap_pct_by_biome.pdf">Download vector PDF</a>
+        · <a href="tabelas/sensitivity-gap-by-year-csv.html">Data</a></figcaption>
+      </figure>
+
+    </div>
 
     <h3>Three invariance checks</h3>
     <div class="tabela-wrap" tabindex="0">
@@ -351,6 +520,27 @@
       </table>
     </div>
 
+    <div class="figuras">
+
+      <figure class="figura" id="fig11">
+        <picture>
+          <source type="image/png"
+            srcset="figuras/fig11_ratio_planted_harvested-400.png 400w, figuras/fig11_ratio_planted_harvested-800.png 800w, figuras/fig11_ratio_planted_harvested-1600.png 1600w"
+            sizes="(max-width: 1160px) calc(100vw - 72px), 1088px">
+          <img src="figuras/fig11_ratio_planted_harvested-1600.png" width="1600" height="814"
+            loading="lazy" decoding="async"
+            alt="Seven small-multiple panels showing the PAM/MapBiomas ratio from 2020 to 2025 on a log scale, computed once with planted area (solid blue) and once with harvested area (dashed orange); the two curves overlap except in the Caatinga panel in 2025, where the harvested-area ratio is 2.05 against 2.37 for planted area.">
+        </picture>
+        <figcaption><strong>Figure 11.</strong> PAM/MapBiomas ratio computed with
+        planted area and with harvested area, by biome, 2020–2025, on a log
+        scale; the curves coincide except for the Caatinga in 2025, where the
+        ratio falls from 2.37 with planted area to 2.05 with harvested area.
+        <a href="figuras/fig11_ratio_planted_harvested.pdf">Download vector PDF</a>
+        · <a href="tabelas/sensitivity-ratio-planted-harvested-csv.html">Data</a></figcaption>
+      </figure>
+
+    </div>
+
     <div class="aviso">
       <p><strong>Caatinga is where the choice of variable matters.</strong> It has
       the largest planted-vs-harvested shift of any biome in every year of the
@@ -358,6 +548,27 @@
       (2024) and 13.14% (2025). Because the Caatinga holds a small share of the
       national crop area, the national figure stays near 0.7% — the tables show
       the effect where it actually sits, at biome level.</p>
+    </div>
+
+    <div class="figuras">
+
+      <figure class="figura" id="fig12">
+        <picture>
+          <source type="image/png"
+            srcset="figuras/fig12_municipal_equality-400.png 400w, figuras/fig12_municipal_equality-800.png 800w, figuras/fig12_municipal_equality-1600.png 1600w"
+            sizes="(max-width: 1160px) calc(100vw - 72px), 1088px">
+          <img src="figuras/fig12_municipal_equality-1600.png" width="1600" height="821"
+            loading="lazy" decoding="async"
+            alt="Line chart from 2000 to 2025 with two series: the percentage of municipalities where planted area equals harvested area (67.6–86.2%) and the percentage of national planted area in those municipalities (54.9–89.5%); both end in 2025 at 80.9% and 83.4%.">
+        </picture>
+        <figcaption><strong>Figure 12.</strong> Share of municipalities and of
+        planted area in which planted area equals harvested area, 2000–2025, in
+        percent; in 2025 the shares are 80.9% of municipalities and 83.4% of
+        planted area.
+        <a href="figuras/fig12_municipal_equality.pdf">Download vector PDF</a>
+        · <a href="tabelas/sensitivity-municipal-equality-csv.html">Data</a></figcaption>
+      </figure>
+
     </div>
   </div>
 </section>
@@ -398,9 +609,10 @@
   <div class="container">
     <h2>Scope</h2>
     <p>This site publishes the paper's tabular results (nine CSVs), their JSON
-    metadata (six files) and the two figures, plus the pages that display them.
-    Not published here: rasters, shapefiles, the manuscript and the pipeline
-    code, which are available on request.</p>
+    metadata (six files) and twelve figures — the paper's three figures (1–3)
+    and nine supplementary figures — plus the pages that display them. Not
+    published here: rasters, shapefiles, the manuscript and the pipeline code,
+    which are available on request.</p>
   </div>
 </section>
 
@@ -408,8 +620,8 @@
   <div class="container">
     <h2>License and citation</h2>
     <p>MapBiomas-derived tables — the PAM vs MapBiomas comparison and the
-    planted/harvested ratio table — and both figures are a derivative of
-    Collection 11 and are distributed under
+    planted/harvested ratio table — and Figures 2, 3, 5–8 and 11 are a
+    derivative of Collection 11 and are distributed under
     <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>.
     SIDRA/PAM data are public. Reuse must attribute MapBiomas and IBGE/SIDRA.</p>
     <div class="aviso">

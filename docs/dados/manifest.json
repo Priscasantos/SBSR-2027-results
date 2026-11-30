@@ -1,21 +1,21 @@
 {
   "manifest_version": 1,
-  "generated_at": "2026-11-30T19:44:10Z",
+  "generated_at": "2026-11-30T21:44:34Z",
   "generator": "sidra-automation graphics_SBSR_2027",
   "title": "SBSR 2027 — published data and figures",
-  "description": "Inventory of every dataset and figure published under docs/: MapBiomas Collection 11 area tables, SIDRA/PAM areal-weighted biome series and sensitivity tables, and the article figures with their responsive PNG derivatives.",
+  "description": "Inventory of every dataset and figure published under docs/: MapBiomas Collection 11 area tables, SIDRA/PAM areal-weighted biome series and sensitivity tables, and the published figures — the paper's three figures and nine supplementary figures — with their responsive PNG derivatives.",
   "base_path": "docs/",
   "path_convention": "Every path is relative to docs/ (the GitHub Pages root).",
   "column_convention": "For tabular entries rows counts data rows (header excluded) and columns lists the CSV header in file order. Figure entries carry rows=null and columns=null.",
   "counts": {
-    "entries": 13,
+    "entries": 32,
     "datasets": {
       "col11": 3,
       "sidra": 6,
-      "figures": 4
+      "figures": 23
     },
-    "variant_files": 5,
-    "total_bytes_all_files": 779638
+    "variant_files": 33,
+    "total_bytes_all_files": 4417229
   },
   "entries": [
     {
@@ -236,6 +236,36 @@
       "bytes": 2089
     },
     {
+      "id": "figures/fig01_workflow.png",
+      "path": "figuras/fig01_workflow.png",
+      "dataset": "figures",
+      "description": "Workflow diagram of the SBSR 2027 analysis, as printed in the article. Raster master at 400×400 px; the diagram has no vector version.",
+      "rows": null,
+      "columns": null,
+      "period": "2000-2025",
+      "method": "Diagram exported from the article's LaTeX build; raster PNG at 400×400 px.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "SBSR_2027_latex/LaTeX_Template_SBSR_English/build/figures/Fluxograma_Artigo_SBSR_2027_atualizado_30_11_2026.png"
+      ],
+      "sha256": "8906b723f2ab0c143e59d24066af67efb94d1de2eca7062aed676bfc49da3f85",
+      "bytes": 76371,
+      "format": "png",
+      "width_px": 400,
+      "height_px": 400,
+      "variants": [
+        {
+          "width": 400,
+          "height": 400,
+          "path": "figuras/fig01_workflow-400.png",
+          "bytes": 21245,
+          "sha256": "4b336875ea73b2c7b87558a214b78bcfa7c87eda82204c35b7ced079eb8214dd"
+        }
+      ],
+      "srcset": "figuras/fig01_workflow-400.png 400w",
+      "default_width": 400
+    },
+    {
       "id": "figures/figC02b_niveis_com_gap_Mha.png",
       "path": "figuras/figC02b_niveis_com_gap_Mha.png",
       "dataset": "figures",
@@ -348,6 +378,555 @@
       ],
       "sha256": "16e7a567a10978ce4925387cfcf0e51009106b78d5636ee0ccf098b4648f4db6",
       "bytes": 15845,
+      "format": "pdf"
+    },
+    {
+      "id": "figures/fig04_pam_by_biome.png",
+      "path": "figuras/fig04_pam_by_biome.png",
+      "dataset": "figures",
+      "description": "PAM/IBGE planted and harvested crop area by biome, 2020–2025, in Mha: six small multiples with independent vertical scales, each annotating the 2020→2025 change in planted area.",
+      "rows": null,
+      "columns": null,
+      "period": "2020-2025",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/PAM_graphs/scripts/gerar_graficos_pam.py from the areal-weighted PAM series; the six-biome sum is validated against the national PB control to 0.01 ha.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/PAM_graphs/figuras/figP01_pam_por_bioma.png"
+      ],
+      "sha256": "0873e369beb071e885d0c259ffb03bb462f4cf273bc37965041d751fbb9f32f6",
+      "bytes": 245072,
+      "format": "png",
+      "width_px": 2046,
+      "height_px": 1184,
+      "variants": [
+        {
+          "width": 400,
+          "height": 231,
+          "path": "figuras/fig04_pam_by_biome-400.png",
+          "bytes": 19941,
+          "sha256": "4745485f0762b2d46ec158a5ab13a7e88a1129bfac9f50458038a302ba6b1fae"
+        },
+        {
+          "width": 800,
+          "height": 463,
+          "path": "figuras/fig04_pam_by_biome-800.png",
+          "bytes": 48241,
+          "sha256": "4d305b2bb85b6d2436a140bc9e44ceca487f6d3fc48af85151b8998539350b6d"
+        },
+        {
+          "width": 1600,
+          "height": 926,
+          "path": "figuras/fig04_pam_by_biome-1600.png",
+          "bytes": 125808,
+          "sha256": "65234fa15adbc6f5f80f8999722c9269bf862728d501a4bf0259a3c5ce8100f4"
+        }
+      ],
+      "srcset": "figuras/fig04_pam_by_biome-400.png 400w, figuras/fig04_pam_by_biome-800.png 800w, figuras/fig04_pam_by_biome-1600.png 1600w",
+      "default_width": 1600
+    },
+    {
+      "id": "figures/fig04_pam_by_biome.pdf",
+      "path": "figuras/fig04_pam_by_biome.pdf",
+      "dataset": "figures",
+      "description": "Vector version of PAM planted and harvested area by biome, 2020–2025, Mha. MediaBox 491.195×284.397 pt.",
+      "rows": null,
+      "columns": null,
+      "period": "2020-2025",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/PAM_graphs/scripts/gerar_graficos_pam.py from the areal-weighted PAM series; the six-biome sum is validated against the national PB control to 0.01 ha.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/PAM_graphs/figuras/figP01_pam_por_bioma.pdf"
+      ],
+      "sha256": "8f38ef85e1c1c45a22c87078e3a3ec85851586a7ef0c36be7f348c482f5914a7",
+      "bytes": 19632,
+      "format": "pdf"
+    },
+    {
+      "id": "figures/fig05_mb_composition.png",
+      "path": "figuras/fig05_mb_composition.png",
+      "dataset": "figures",
+      "description": "MapBiomas Collection 11 cropland area by biome, 2020–2025: (a) stacked area in Mha; (b) each biome's share of the national total in %. Pantanal is noted as too thin to see in either panel.",
+      "rows": null,
+      "columns": null,
+      "period": "2020-2025",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/MB_graphs/scripts/gerar_graficos_mapbiomas.py from the Collection 11 crop-area table (classes 19 + 36); the six-biome sum is validated against the Brasil row to 0.01 ha.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/MB_graphs/figuras/fig01_estoque_e_composicao.png"
+      ],
+      "sha256": "35590fbe577250751e6a86772ac323409b6ab86c6eb04d219c3faf82b8d355b2",
+      "bytes": 110876,
+      "format": "png",
+      "width_px": 2049,
+      "height_px": 993,
+      "variants": [
+        {
+          "width": 400,
+          "height": 194,
+          "path": "figuras/fig05_mb_composition-400.png",
+          "bytes": 9583,
+          "sha256": "ce0d215d566b9c30c36f10d9d6c455d5354d8f30db3c6d8a916b34702fa8d238"
+        },
+        {
+          "width": 800,
+          "height": 388,
+          "path": "figuras/fig05_mb_composition-800.png",
+          "bytes": 22896,
+          "sha256": "46654778cdf492a543d246bdfcaef1fe52353070127d6f9dfc37e97d0f5753e0"
+        },
+        {
+          "width": 1600,
+          "height": 775,
+          "path": "figuras/fig05_mb_composition-1600.png",
+          "bytes": 55503,
+          "sha256": "54241c51f040c5084c96d932fa7301d0689915fb7ef39cfffc28741d26e1741b"
+        }
+      ],
+      "srcset": "figuras/fig05_mb_composition-400.png 400w, figuras/fig05_mb_composition-800.png 800w, figuras/fig05_mb_composition-1600.png 1600w",
+      "default_width": 1600
+    },
+    {
+      "id": "figures/fig05_mb_composition.pdf",
+      "path": "figuras/fig05_mb_composition.pdf",
+      "dataset": "figures",
+      "description": "Vector version of MapBiomas cropland area and composition by biome, 2020–2025. MediaBox 492.293×238.278 pt.",
+      "rows": null,
+      "columns": null,
+      "period": "2020-2025",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/MB_graphs/scripts/gerar_graficos_mapbiomas.py from the Collection 11 crop-area table (classes 19 + 36); the six-biome sum is validated against the Brasil row to 0.01 ha.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/MB_graphs/figuras/fig01_estoque_e_composicao.pdf"
+      ],
+      "sha256": "d63fbdd5ea45b1a3d0e92dd42c7402e6f7c7ee60e1261df41dd4ef410dd2f183",
+      "bytes": 16229,
+      "format": "pdf"
+    },
+    {
+      "id": "figures/fig06_mb_small_multiples.png",
+      "path": "figuras/fig06_mb_small_multiples.png",
+      "dataset": "figures",
+      "description": "MapBiomas cropland area by biome, 2020–2025, in Mha: six small multiples with independent vertical scales and the 2020→2025 percentage change annotated in each panel.",
+      "rows": null,
+      "columns": null,
+      "period": "2020-2025",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/MB_graphs/scripts/gerar_graficos_mapbiomas.py from the Collection 11 crop-area table (classes 19 + 36).",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/MB_graphs/figuras/fig02_small_multiples.png"
+      ],
+      "sha256": "29e011164309a16f986d491702b3f72f53a0a1ac059d1d7b32c0ac92c8641746",
+      "bytes": 196312,
+      "format": "png",
+      "width_px": 2069,
+      "height_px": 1101,
+      "variants": [
+        {
+          "width": 400,
+          "height": 213,
+          "path": "figuras/fig06_mb_small_multiples-400.png",
+          "bytes": 14211,
+          "sha256": "cd3be886918575befea9316b458bd6193e303400a691cb9cb6700f139c1cc76c"
+        },
+        {
+          "width": 800,
+          "height": 426,
+          "path": "figuras/fig06_mb_small_multiples-800.png",
+          "bytes": 33796,
+          "sha256": "4fa38b36f68a63b465bed99985fb5f8f37576d0885eddda7d2ded79a248563ea"
+        },
+        {
+          "width": 1600,
+          "height": 851,
+          "path": "figuras/fig06_mb_small_multiples-1600.png",
+          "bytes": 88032,
+          "sha256": "2869f028bdedd9ded34dff887d6ef4ea694ddcf120f723791bcd7f07c5522f19"
+        }
+      ],
+      "srcset": "figuras/fig06_mb_small_multiples-400.png 400w, figuras/fig06_mb_small_multiples-800.png 800w, figuras/fig06_mb_small_multiples-1600.png 1600w",
+      "default_width": 1600
+    },
+    {
+      "id": "figures/fig06_mb_small_multiples.pdf",
+      "path": "figuras/fig06_mb_small_multiples.pdf",
+      "dataset": "figures",
+      "description": "Vector version of MapBiomas cropland area by biome, 2020–2025, Mha. MediaBox 497.164×264.340 pt.",
+      "rows": null,
+      "columns": null,
+      "period": "2020-2025",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/MB_graphs/scripts/gerar_graficos_mapbiomas.py from the Collection 11 crop-area table (classes 19 + 36).",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/MB_graphs/figuras/fig02_small_multiples.pdf"
+      ],
+      "sha256": "44d7377ca9578e1de729978f0ee7b195b2b78943c32a691783578d3e9bd0f012",
+      "bytes": 21650,
+      "format": "pdf"
+    },
+    {
+      "id": "figures/fig07_comparison_index.png",
+      "path": "figuras/fig07_comparison_index.png",
+      "dataset": "figures",
+      "description": "PAM planted-area and MapBiomas crop-area indices by biome, 2020–2025, with 2020 = 100; the 2025 endpoint of each series is labelled.",
+      "rows": null,
+      "columns": null,
+      "period": "2020-2025",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/comparacao/scripts/gerar_graficos_comparacao.py from the areal-weighted PAM series and the MapBiomas crop-area table.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/comparacao/figuras/figC02_indice.png"
+      ],
+      "sha256": "585d323caf7dbb4b464e1feb54d5c93da9dc8c1119e20fcabf4fa83f5267acf8",
+      "bytes": 208059,
+      "format": "png",
+      "width_px": 2046,
+      "height_px": 1209,
+      "variants": [
+        {
+          "width": 400,
+          "height": 236,
+          "path": "figuras/fig07_comparison_index-400.png",
+          "bytes": 18717,
+          "sha256": "da96ef16749cc3a19ebbd2f0e631daeb0b8b7ba5aad3b95b1daba6db23192e76"
+        },
+        {
+          "width": 800,
+          "height": 473,
+          "path": "figuras/fig07_comparison_index-800.png",
+          "bytes": 45988,
+          "sha256": "57a033912f7939f837da093ecf492d2241ea8c125c7d128dbc968a1390504cfe"
+        },
+        {
+          "width": 1600,
+          "height": 945,
+          "path": "figuras/fig07_comparison_index-1600.png",
+          "bytes": 120047,
+          "sha256": "4b112344b7df33253ad7f382cfa0107cf099ecec2576caf43001adc7934c4964"
+        }
+      ],
+      "srcset": "figuras/fig07_comparison_index-400.png 400w, figuras/fig07_comparison_index-800.png 800w, figuras/fig07_comparison_index-1600.png 1600w",
+      "default_width": 1600
+    },
+    {
+      "id": "figures/fig07_comparison_index.pdf",
+      "path": "figuras/fig07_comparison_index.pdf",
+      "dataset": "figures",
+      "description": "Vector version of PAM and MapBiomas indices by biome, 2020 = 100. MediaBox 491.129×290.481 pt.",
+      "rows": null,
+      "columns": null,
+      "period": "2020-2025",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/comparacao/scripts/gerar_graficos_comparacao.py from the areal-weighted PAM series and the MapBiomas crop-area table.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/comparacao/figuras/figC02_indice.pdf"
+      ],
+      "sha256": "b7a4d9a41031646153e4718ec00ed21d5d904aa7eea72f08b82ce177fc079539",
+      "bytes": 19229,
+      "format": "pdf"
+    },
+    {
+      "id": "figures/fig08_gap_and_drift.png",
+      "path": "figuras/fig08_gap_and_drift.png",
+      "dataset": "figures",
+      "description": "PAM−MapBiomas gap decomposed by biome as stacked bars in Mha (a), with an inset for the Pampa's negative 2020–2021 segment, and the 2020→2025 drift of the PAM/MapBiomas ratio as a dumbbell on a log scale (b).",
+      "rows": null,
+      "columns": null,
+      "period": "2020-2025",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/comparacao/scripts/gerar_graficos_comparacao.py from the areal-weighted PAM series and the MapBiomas crop-area table.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/comparacao/figuras/figC03_gap_e_deriva_Mha.png"
+      ],
+      "sha256": "8ee4729eec3ed682e6d4c53c4503465b36b059ba8a23638bbe6aa315adae0842",
+      "bytes": 154761,
+      "format": "png",
+      "width_px": 2028,
+      "height_px": 837,
+      "variants": [
+        {
+          "width": 400,
+          "height": 165,
+          "path": "figuras/fig08_gap_and_drift-400.png",
+          "bytes": 13145,
+          "sha256": "ab3e143c5c5b4ce3aac6cd0b38e4344b9dd61607547dfda2623fbc01f44d2e46"
+        },
+        {
+          "width": 800,
+          "height": 330,
+          "path": "figuras/fig08_gap_and_drift-800.png",
+          "bytes": 30685,
+          "sha256": "41650b9f07279df79432f346492d24ef151448a40facd2d6560a91cd8e087f82"
+        },
+        {
+          "width": 1600,
+          "height": 660,
+          "path": "figuras/fig08_gap_and_drift-1600.png",
+          "bytes": 75255,
+          "sha256": "17e1a91ee1f654263803bb7781a97f405c726e92b306e6834982ea27dcbe1762"
+        }
+      ],
+      "srcset": "figuras/fig08_gap_and_drift-400.png 400w, figuras/fig08_gap_and_drift-800.png 800w, figuras/fig08_gap_and_drift-1600.png 1600w",
+      "default_width": 1600
+    },
+    {
+      "id": "figures/fig08_gap_and_drift.pdf",
+      "path": "figuras/fig08_gap_and_drift.pdf",
+      "dataset": "figures",
+      "description": "Vector version of PAM−MapBiomas gap decomposition and ratio drift, Mha. MediaBox 486.676×201.083 pt.",
+      "rows": null,
+      "columns": null,
+      "period": "2020-2025",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/comparacao/scripts/gerar_graficos_comparacao.py from the areal-weighted PAM series and the MapBiomas crop-area table.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/comparacao/figuras/figC03_gap_e_deriva_Mha.pdf"
+      ],
+      "sha256": "02aa921239004365d6f1054987d63965f67d77be55e36cefa39644bfdf892812",
+      "bytes": 24200,
+      "format": "pdf"
+    },
+    {
+      "id": "figures/fig09_planted_vs_harvested.png",
+      "path": "figuras/fig09_planted_vs_harvested.png",
+      "dataset": "figures",
+      "description": "PAM planted and harvested crop area by biome and for Brazil, 2000–2025, in Mha: seven small multiples with independent vertical scales.",
+      "rows": null,
+      "columns": null,
+      "period": "2000-2025",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/sensibilidade/scripts/gerar_figuras_site.py from series_duplas_bioma_ano.csv.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/sensibilidade/figuras/figS01_planted_vs_harvested_by_biome.png"
+      ],
+      "sha256": "ea7a22c6ef2941db0aa9e797b562e252bbded20f3eb9ad91e2842facec6fe3ac",
+      "bytes": 353732,
+      "format": "png",
+      "width_px": 2128,
+      "height_px": 2072,
+      "variants": [
+        {
+          "width": 400,
+          "height": 389,
+          "path": "figuras/fig09_planted_vs_harvested-400.png",
+          "bytes": 25687,
+          "sha256": "0b8c012a01f1113b75cb4b87df1f0b16cf6fe598048cec5e2c5a69d18309bd93"
+        },
+        {
+          "width": 800,
+          "height": 779,
+          "path": "figuras/fig09_planted_vs_harvested-800.png",
+          "bytes": 63871,
+          "sha256": "376ef31ea715c65299eda56d6164484b2ebe54ad160cd065f0d23cc6f0fa0968"
+        },
+        {
+          "width": 1600,
+          "height": 1558,
+          "path": "figuras/fig09_planted_vs_harvested-1600.png",
+          "bytes": 165081,
+          "sha256": "5e6656c8d052fbe4414508cb74f8f2e0eb620fe72b606f892515dd440a56cc9d"
+        }
+      ],
+      "srcset": "figuras/fig09_planted_vs_harvested-400.png 400w, figuras/fig09_planted_vs_harvested-800.png 800w, figuras/fig09_planted_vs_harvested-1600.png 1600w",
+      "default_width": 1600
+    },
+    {
+      "id": "figures/fig09_planted_vs_harvested.pdf",
+      "path": "figuras/fig09_planted_vs_harvested.pdf",
+      "dataset": "figures",
+      "description": "Vector version of PAM planted and harvested area by biome, 2000–2025, Mha. MediaBox 511.642×498.063 pt.",
+      "rows": null,
+      "columns": null,
+      "period": "2000-2025",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/sensibilidade/scripts/gerar_figuras_site.py from series_duplas_bioma_ano.csv.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/sensibilidade/figuras/figS01_planted_vs_harvested_by_biome.pdf"
+      ],
+      "sha256": "1706879a69fbf31625daf9d739f8246cc92ea10e05fd36d488fd346a16f31b5b",
+      "bytes": 25135,
+      "format": "pdf"
+    },
+    {
+      "id": "figures/fig10_gap_pct_by_biome.png",
+      "path": "figuras/fig10_gap_pct_by_biome.png",
+      "dataset": "figures",
+      "description": "Planted−harvested gap as a percentage of planted area by biome and for Brazil, 2000–2025, on a shared 0–27% scale; the Caatinga is highlighted.",
+      "rows": null,
+      "columns": null,
+      "period": "2000-2025",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/sensibilidade/scripts/gerar_figuras_site.py from gap_by_year.csv.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/sensibilidade/figuras/figS02_gap_pct_by_biome.png"
+      ],
+      "sha256": "a450744bf7c65b590658395221d045c121d59028b995c5aa24906a0d8af3c7ca",
+      "bytes": 290867,
+      "format": "png",
+      "width_px": 2118,
+      "height_px": 2072,
+      "variants": [
+        {
+          "width": 400,
+          "height": 391,
+          "path": "figuras/fig10_gap_pct_by_biome-400.png",
+          "bytes": 22355,
+          "sha256": "375c42400d044b9ff3e35fe546e312f5e0ee541831facc768ef94ae63dd57ce8"
+        },
+        {
+          "width": 800,
+          "height": 783,
+          "path": "figuras/fig10_gap_pct_by_biome-800.png",
+          "bytes": 55180,
+          "sha256": "2a6c0555aa0f02edca2b6fab948a95566b748f884ee91718a824c6181287430e"
+        },
+        {
+          "width": 1600,
+          "height": 1565,
+          "path": "figuras/fig10_gap_pct_by_biome-1600.png",
+          "bytes": 145451,
+          "sha256": "81ec9f772ea6d77723e6f5be5ba6fc9b9b3e33be1b8a8ede7fb80a1c6049b49d"
+        }
+      ],
+      "srcset": "figuras/fig10_gap_pct_by_biome-400.png 400w, figuras/fig10_gap_pct_by_biome-800.png 800w, figuras/fig10_gap_pct_by_biome-1600.png 1600w",
+      "default_width": 1600
+    },
+    {
+      "id": "figures/fig10_gap_pct_by_biome.pdf",
+      "path": "figuras/fig10_gap_pct_by_biome.pdf",
+      "dataset": "figures",
+      "description": "Vector version of Planted−harvested gap by biome, 2000–2025, % of planted area. MediaBox 509.717×498.063 pt.",
+      "rows": null,
+      "columns": null,
+      "period": "2000-2025",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/sensibilidade/scripts/gerar_figuras_site.py from gap_by_year.csv.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/sensibilidade/figuras/figS02_gap_pct_by_biome.pdf"
+      ],
+      "sha256": "0a49fd4842d7859f8161f894f0bec68836ecaa67db66a7c9d0bf7afcef79b99b",
+      "bytes": 25880,
+      "format": "pdf"
+    },
+    {
+      "id": "figures/fig11_ratio_planted_harvested.png",
+      "path": "figuras/fig11_ratio_planted_harvested.png",
+      "dataset": "figures",
+      "description": "PAM/MapBiomas ratio computed with planted area and with harvested area, by biome, 2020–2025, on a log scale with a 1:1 line.",
+      "rows": null,
+      "columns": null,
+      "period": "2020-2025",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/sensibilidade/scripts/gerar_figuras_site.py from sensitivity_ratio.csv; both ratios share the same pixel-counted MapBiomas denominator and are not recomputed here.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/sensibilidade/figuras/figS03_ratio_planted_vs_harvested.png"
+      ],
+      "sha256": "4b1fc5f59056ebc875f44669f0194c2d6a63151869724da5aed91d2c33e6058e",
+      "bytes": 165544,
+      "format": "png",
+      "width_px": 2126,
+      "height_px": 1082,
+      "variants": [
+        {
+          "width": 400,
+          "height": 204,
+          "path": "figuras/fig11_ratio_planted_harvested-400.png",
+          "bytes": 16600,
+          "sha256": "d86ad15653e0221e5fa8e2eb6ce05b7f03d817d184e49c23167e9cd9e036b210"
+        },
+        {
+          "width": 800,
+          "height": 407,
+          "path": "figuras/fig11_ratio_planted_harvested-800.png",
+          "bytes": 40945,
+          "sha256": "508b3ed9d918a979d1e13d48a04cc12da75c9ccd5527830374c56504c7ab6eba"
+        },
+        {
+          "width": 1600,
+          "height": 814,
+          "path": "figuras/fig11_ratio_planted_harvested-1600.png",
+          "bytes": 106313,
+          "sha256": "387cf456adda9fa58521ecdb87144068abdbe963d8aaa3a99ee28ebe5e83c9a7"
+        }
+      ],
+      "srcset": "figuras/fig11_ratio_planted_harvested-400.png 400w, figuras/fig11_ratio_planted_harvested-800.png 800w, figuras/fig11_ratio_planted_harvested-1600.png 1600w",
+      "default_width": 1600
+    },
+    {
+      "id": "figures/fig11_ratio_planted_harvested.pdf",
+      "path": "figuras/fig11_ratio_planted_harvested.pdf",
+      "dataset": "figures",
+      "description": "Vector version of PAM/MapBiomas ratio with planted and harvested area, 2020–2025. MediaBox 510.844×260.361 pt.",
+      "rows": null,
+      "columns": null,
+      "period": "2020-2025",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/sensibilidade/scripts/gerar_figuras_site.py from sensitivity_ratio.csv; both ratios share the same pixel-counted MapBiomas denominator and are not recomputed here.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/sensibilidade/figuras/figS03_ratio_planted_vs_harvested.pdf"
+      ],
+      "sha256": "13d57dce3e75aeb4fef959ac42d7cc7d18fcba1738a640c40747787b5cd9a10b",
+      "bytes": 20883,
+      "format": "pdf"
+    },
+    {
+      "id": "figures/fig12_municipal_equality.png",
+      "path": "figuras/fig12_municipal_equality.png",
+      "dataset": "figures",
+      "description": "Share of municipalities and of planted area in which planted area equals harvested area, 2000–2025, in %.",
+      "rows": null,
+      "columns": null,
+      "period": "2000-2025",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/sensibilidade/scripts/gerar_figuras_site.py from municipal_equality_by_year.csv (SIDRA table 5457 municipal parity).",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/sensibilidade/figuras/figS04_municipal_equality.png"
+      ],
+      "sha256": "534a67b625d91216dad082821cb1dda0b140f3943ab232b1f6bdf4ee493c69c0",
+      "bytes": 152693,
+      "format": "png",
+      "width_px": 1930,
+      "height_px": 990,
+      "variants": [
+        {
+          "width": 400,
+          "height": 205,
+          "path": "figuras/fig12_municipal_equality-400.png",
+          "bytes": 11182,
+          "sha256": "03a72b474a84a3c55b1acded1f1830995cb27e0d94eefe4ba86fe88135d7d07e"
+        },
+        {
+          "width": 800,
+          "height": 410,
+          "path": "figuras/fig12_municipal_equality-800.png",
+          "bytes": 27609,
+          "sha256": "1707f6b8a5958cea8a0ea99aa3d65316ae97912f5a474597998e0e7876eca621"
+        },
+        {
+          "width": 1600,
+          "height": 821,
+          "path": "figuras/fig12_municipal_equality-1600.png",
+          "bytes": 72083,
+          "sha256": "df6c3de49f6f5e60f89acf412f9d360f586df4790bb840c7945bb90f3632947b"
+        }
+      ],
+      "srcset": "figuras/fig12_municipal_equality-400.png 400w, figuras/fig12_municipal_equality-800.png 800w, figuras/fig12_municipal_equality-1600.png 1600w",
+      "default_width": 1600
+    },
+    {
+      "id": "figures/fig12_municipal_equality.pdf",
+      "path": "figuras/fig12_municipal_equality.pdf",
+      "dataset": "figures",
+      "description": "Vector version of Municipal parity of planted and harvested area, 2000–2025, %. MediaBox 463.899×239.213 pt.",
+      "rows": null,
+      "columns": null,
+      "period": "2000-2025",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/sensibilidade/scripts/gerar_figuras_site.py from municipal_equality_by_year.csv (SIDRA table 5457 municipal parity).",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/sensibilidade/figuras/figS04_municipal_equality.pdf"
+      ],
+      "sha256": "fdfa4ab290bacca53a7b6e61099760031439cd968015729c719072132f04b4b5",
+      "bytes": 15016,
       "format": "pdf"
     }
   ]

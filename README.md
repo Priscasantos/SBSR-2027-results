@@ -10,10 +10,11 @@ compares two independent estimates of crop area in Brazil's six biomes,
   on the 30 m Brazil Albers grid (2020–2025).
 
 The site presents nine CSV tables as filterable pages, publishes the six JSON
-metadata files and the two article figures, and records the provenance,
-checksums and the key numbers quoted in the text. It is a **read-only snapshot**
-of data processed in the private `sidra-automation` repository; the pipeline
-code, rasters and shapefiles are not distributed here.
+metadata files and twelve figures — the paper's three figures (1–3) and nine
+supplementary figures — and records the provenance, checksums and the key
+numbers quoted in the text. It is a **read-only snapshot** of data processed in
+the private `sidra-automation` repository; the pipeline code, rasters and
+shapefiles are not distributed here.
 
 Published at <https://priscasantos.github.io/SBSR-2027-results/>.
 
@@ -31,12 +32,12 @@ Published at <https://priscasantos.github.io/SBSR-2027-results/>.
 │   ├── licenca.html              # licence and attribution
 │   ├── estilo.css
 │   ├── dados/
-│   │   ├── manifest.json         # 13 entries: path, rows, columns, sha256, bytes
-│   │   ├── checksums.sha256      # 19 canonical files, sha256sum -c format
+│   │   ├── manifest.json         # 32 entries: path, rows, columns, sha256, bytes
+│   │   ├── checksums.sha256      # 38 canonical files, sha256sum -c format
 │   │   ├── key-numbers.json      # claims sheet: every number cited on the site
 │   │   ├── col11/                # 3 CSV + 6 JSON (frozen)
 │   │   └── sidra/                # 6 CSV + README.md (frozen)
-│   ├── figuras/                  # 2 PNG + 2 PDF originals, 5 responsive PNGs
+│   ├── figuras/                  # 12 PNG + 11 PDF originals, 33 responsive PNGs
 │   └── tabelas/                  # 9 table pages
 └── tools/
     └── verify_site.py            # stdlib-only site verifier
@@ -94,11 +95,8 @@ disk.
    LC_ALL=C bash -c '
      sha256sum docs/dados/col11/*.csv docs/dados/col11/*.json \
                docs/dados/sidra/*.csv \
-               docs/figuras/figC01b_razao_pam_mb.pdf \
-               docs/figuras/figC01b_razao_pam_mb.png \
-               docs/figuras/figC02b_niveis_com_gap_Mha.pdf \
-               docs/figuras/figC02b_niveis_com_gap_Mha.png \
-     | sort -k2 > docs/dados/checksums.sha256'
+               docs/figuras/*.pdf docs/figuras/*.png \
+     | grep -vE -- "-[0-9]+\.png$" | sort -k2 > docs/dados/checksums.sha256'
    ```
 
    The responsive `-400`/`-800`/`-1600` PNGs are encoder-dependent and are
@@ -122,7 +120,7 @@ python3 tools/verify_site.py --strict
 Expected output:
 
 ```
-OK pages=11 tables=9 rows=833 manifest=13 checksums=19 lang=en errors=0
+OK pages=11 tables=9 rows=833 manifest=32 checksums=38 lang=en errors=0
 ```
 
 Individual modes can be combined, and each exits non-zero on failure:
@@ -133,7 +131,7 @@ Individual modes can be combined, and each exits non-zero on failure:
 | `--lang` | every page is `lang="en"`; no Portuguese residue outside table cells, `<code>` and the biome/source allowlist |
 | `--tables` | `<caption>`, `th scope` and `<tbody>` row count against the linked CSV, for all nine table pages |
 | `--manifest` | manifest parses; every path exists; `sha256` and `bytes` match |
-| `--checksums` | `checksums.sha256` covers and verifies the 19 canonical files |
+| `--checksums` | `checksums.sha256` covers and verifies the 38 canonical files |
 | `--a11y` | one `<h1>`, `alt`/`width`/`height` on images, `label for` targets, `aria-live` on the filter counter |
 
 The checksum file can also be checked directly:

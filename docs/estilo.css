@@ -190,6 +190,8 @@ nav.principal a:hover, nav.principal a:focus { text-decoration: underline; }
 .figura img { display: block; max-width: 100%; width: 100%; height: auto; }
 .figura figcaption { margin-top: .8rem; font-size: .85rem; color: var(--suave); }
 .figura figcaption strong { color: var(--texto); }
+/* 432px card = 400px image inside 1rem padding; the 400x400 source is never upscaled */
+.figura-estreita { max-width: 432px; }
 /* table caption */
 caption {
   caption-side: top;

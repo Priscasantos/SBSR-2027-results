@@ -158,6 +158,24 @@
       "note": "Largest planted-vs-harvested shift of any biome-year."
     },
     {
+      "id": "caatinga-ratio-2025-planted",
+      "display": "2.37",
+      "value": 2.365633,
+      "unit": "ratio",
+      "period": "2025",
+      "source": "docs/dados/sidra/sensitivity_ratio_planted_harvested.csv, row year=2025 biome=Caatinga, column ratio_planted",
+      "note": "PAM planted area divided by MapBiomas crop area; quoted in the Figure 11 caption."
+    },
+    {
+      "id": "caatinga-ratio-2025-harvested",
+      "display": "2.05",
+      "value": 2.054682,
+      "unit": "ratio",
+      "period": "2025",
+      "source": "docs/dados/sidra/sensitivity_ratio_planted_harvested.csv, row year=2025 biome=Caatinga, column ratio_harvested",
+      "note": "Same ratio computed with harvested area; quoted in the Figure 11 caption."
+    },
+    {
       "id": "pampa-shift-2024",
       "display": "3.18%",
       "value": 3.184602,
@@ -231,39 +249,57 @@
     },
     {
       "id": "municipal-equal-share-min",
-      "display": "75%",
-      "value": 75.081788,
+      "display": "67.6%",
+      "value": 67.584823,
       "unit": "% of municipalities",
-      "period": "2024",
-      "source": "docs/dados/sidra/sensitivity_municipal_equality.csv, row year=2024, column pct_municipalities",
-      "note": "Minimum of 2020-2025; the page quotes the range as 75-86%."
+      "period": "2012",
+      "source": "docs/dados/sidra/sensitivity_municipal_equality.csv, row year=2012, column pct_municipalities",
+      "note": "Minimum of 2000-2025; the page quotes the range as 67.6-86.2%."
     },
     {
       "id": "municipal-equal-share-max",
-      "display": "86%",
-      "value": 86.065126,
+      "display": "86.2%",
+      "value": 86.215676,
       "unit": "% of municipalities",
-      "period": "2020",
-      "source": "docs/dados/sidra/sensitivity_municipal_equality.csv, row year=2020, column pct_municipalities",
-      "note": "Maximum of 2020-2025."
+      "period": "2011",
+      "source": "docs/dados/sidra/sensitivity_municipal_equality.csv, row year=2011, column pct_municipalities",
+      "note": "Maximum of 2000-2025."
     },
     {
       "id": "municipal-equal-area-share-min",
-      "display": "69%",
-      "value": 68.744347,
+      "display": "54.9%",
+      "value": 54.927084,
       "unit": "% of planted area",
-      "period": "2024",
-      "source": "docs/dados/sidra/sensitivity_municipal_equality.csv, row year=2024, column pct_of_planted_area",
-      "note": "Minimum of 2020-2025; the page quotes the range as 69-89%."
+      "period": "2016",
+      "source": "docs/dados/sidra/sensitivity_municipal_equality.csv, row year=2016, column pct_of_planted_area",
+      "note": "Minimum of 2000-2025; the page quotes the range as 54.9-89.5%."
     },
     {
       "id": "municipal-equal-area-share-max",
-      "display": "89%",
+      "display": "89.5%",
       "value": 89.456295,
       "unit": "% of planted area",
       "period": "2020",
       "source": "docs/dados/sidra/sensitivity_municipal_equality.csv, row year=2020, column pct_of_planted_area",
-      "note": "Maximum of 2020-2025."
+      "note": "Maximum of 2000-2025."
+    },
+    {
+      "id": "municipal-equal-2025-pct",
+      "display": "80.9%",
+      "value": 80.917831,
+      "unit": "% of municipalities",
+      "period": "2025",
+      "source": "docs/dados/sidra/sensitivity_municipal_equality.csv, row year=2025, column pct_municipalities",
+      "note": "4,461 of 5,513 municipalities; quoted in the Figure 12 caption."
+    },
+    {
+      "id": "municipal-equal-area-2025-pct",
+      "display": "83.4%",
+      "value": 83.407892,
+      "unit": "% of planted area",
+      "period": "2025",
+      "source": "docs/dados/sidra/sensitivity_municipal_equality.csv, row year=2025, column pct_of_planted_area",
+      "note": "Quoted in the Figure 12 caption."
     },
     {
       "id": "caatinga-shift-2020",
@@ -309,6 +345,15 @@
       "period": "2024",
       "source": "docs/dados/sidra/sensitivity_ratio_planted_harvested.csv, row year=2024 biome=Caatinga, column delta_pct",
       "note": ""
+    },
+    {
+      "id": "caatinga-gap-2012-pct",
+      "display": "24.84%",
+      "value": 24.839350,
+      "unit": "% of planted area",
+      "period": "2012",
+      "source": "docs/dados/sidra/sensitivity_gap_by_year.csv, row year=2012 biome=Caatinga, column gap_pct",
+      "note": "Peak of the 2000-2025 series; quoted in the Figure 10 caption."
     },
     {
       "id": "pam-series-years",
@@ -366,12 +411,12 @@
     },
     {
       "id": "figures",
-      "display": "2 figures",
-      "value": 2,
+      "display": "12 figures",
+      "value": 12,
       "unit": "figures",
-      "period": "2020-2025",
-      "source": "docs/index.html, section 'Figures' (Figure 2 and Figure 3); docs/dados/manifest.json counts.datasets.figures = 4 canonical files",
-      "note": "Each figure is published as an original PNG and a vector PDF, plus responsive PNG derivatives that are not counted as separate figures."
+      "period": "2000-2025",
+      "source": "docs/index.html, sections 'What this is', 'Data', 'Figures' and 'Sensitivity analysis (S-B)'; docs/dados/manifest.json counts.datasets.figures = 23 files (12 PNG originals and 11 PDFs)",
+      "note": "Figures 1-3 appear in the paper (1 is the methodology flowchart, 2 and 3 are the results figures); Figures 4-12 are supplementary figures published for reuse. Figure 1 is the only one without a PDF. Responsive PNG derivatives are not counted as separate figures."
     },
     {
       "id": "table-areas-lavouras-size",
