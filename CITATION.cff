@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you reuse these data or figures, please cite this dataset."
 type: dataset
-title: "PAM/IBGE and MapBiomas crop area by Brazilian biome, 2020-2025: supporting data for SBSR 2027"
-version: 1.1.0
+title: "IBGE's PAM and MapBiomas agriculture area comparison by Brazilian biome, 2020–2025: supporting data for SBSR 2027"
+version: 1.1.1
 abstract: >-
   Tabular results and figures behind the SBSR 2027 article comparing two
   independent estimates of crop area in Brazil's six biomes, 2020-2025:
@@ -18,11 +18,23 @@ authors:
     given-names: "Marcos"
   - family-names: "Silva"
     given-names: "Igor Leite da"
-year: 2026
 date-released: 2026-11-30
 license: CC-BY-SA-4.0
 repository-code: "https://github.com/Priscasantos/SBSR-2027-results"
 url: "https://priscasantos.github.io/SBSR-2027-results/"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Azevedo dos Santos"
+      given-names: "Priscilla"
+    - family-names: "Adami"
+      given-names: "Marcos"
+    - family-names: "Silva"
+      given-names: "Igor Leite da"
+  title: "Agricultural area estimates in Brazil: A comparison between national census and remote sensing statistics at biome level"
+  year: 2026
+  location:
+    name: "São Paulo, Brazil"
 keywords:
   - MapBiomas
   - Collection 11

@@ -172,15 +172,25 @@ and the time window.
 
 ## Citation
 
-`CITATION.cff` is ready for GitHub's “Cite this repository” button. BibTeX:
+`CITATION.cff` is ready for GitHub's “Cite this repository” button. Suggested
+citation:
+
+Santos, P. A. dos; Adami, M.; Silva, I. L. da. IBGE's PAM and MapBiomas
+agriculture area comparison by Brazilian biome, 2020–2025: supporting data for
+SBSR 2027. 2026. Dataset and figures, CC BY-SA 4.0.
+<https://priscasantos.github.io/SBSR-2027-results/>. From article:
+“Agricultural area estimates in Brazil: A comparison between national census
+and remote sensing statistics at biome level”. São Paulo, Brazil.
+
+BibTeX:
 
 ```bibtex
 @dataset{santos2026pam,
   author    = {Azevedo dos Santos, Priscilla and Adami, Marcos and Silva, Igor Leite da},
-  title     = {PAM/IBGE and MapBiomas crop area by Brazilian biome, 2020-2025:
-               supporting data for SBSR 2027},
+  title     = {IBGE's PAM and MapBiomas agriculture area comparison by Brazilian
+               biome, 2020–2025: supporting data for SBSR 2027},
   year      = {2026},
-  version   = {1.1.0},
+  version   = {1.1.1},
   publisher = {GitHub},
   url       = {https://priscasantos.github.io/SBSR-2027-results/},
   license   = {CC-BY-SA-4.0}

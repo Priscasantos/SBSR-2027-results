@@ -51,7 +51,8 @@ ALLOW_PHRASES = (
     "Amazônia", "Mata Atlântica", "Caatinga", "Cerrado", "Pampa", "Pantanal",
     "Brasil (total)", "Lavoura Temporária", "Lavoura Perene", "Total lavouras",
     "SIDRA", "PAM", "IBGE", "MapBiomas", "Produção Agrícola Municipal",
-    "P. A. dos", "Azevedo dos Santos", "Igor Leite da Silva", "Priscilla",
+    "São Paulo", "P. A. dos", "Azevedo dos Santos", "Igor Leite da Silva",
+    "Priscilla",
 )
 
 
