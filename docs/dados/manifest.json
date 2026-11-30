@@ -1,0 +1,354 @@
+{
+  "manifest_version": 1,
+  "generated_at": "2026-11-30T19:44:10Z",
+  "generator": "sidra-automation graphics_SBSR_2027",
+  "title": "SBSR 2027 — published data and figures",
+  "description": "Inventory of every dataset and figure published under docs/: MapBiomas Collection 11 area tables, SIDRA/PAM areal-weighted biome series and sensitivity tables, and the article figures with their responsive PNG derivatives.",
+  "base_path": "docs/",
+  "path_convention": "Every path is relative to docs/ (the GitHub Pages root).",
+  "column_convention": "For tabular entries rows counts data rows (header excluded) and columns lists the CSV header in file order. Figure entries carry rows=null and columns=null.",
+  "counts": {
+    "entries": 13,
+    "datasets": {
+      "col11": 3,
+      "sidra": 6,
+      "figures": 4
+    },
+    "variant_files": 5,
+    "total_bytes_all_files": 779638
+  },
+  "entries": [
+    {
+      "id": "col11/areas_lavouras_2020_2025.csv",
+      "path": "dados/col11/areas_lavouras_2020_2025.csv",
+      "dataset": "col11",
+      "description": "National crop area in the Brazil Albers grid by year and class: temporary crops (19), perennial crops (36) and their total, in pixels, hectares and km².",
+      "rows": 18,
+      "columns": [
+        "ano",
+        "classe_id",
+        "classe_nome",
+        "pixels",
+        "area_ha",
+        "area_km2"
+      ],
+      "period": "2020-2025",
+      "method": "Pixel counting on the Brazil Albers equal-area grid (EPSG:10857, 30 m, 900 m² per pixel); Collection 11 crop classes aggregated into 19 (temporary) and 36 (perennial).",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "sidra-automation MapBiomas Collection 11 pipeline (annual 30 m mosaics; rasters not distributed)"
+      ],
+      "sha256": "b6a4352f539283ac07e23f022e28982a872b771e74da47c4d74b272b76f2af96",
+      "bytes": 1121
+    },
+    {
+      "id": "col11/areas_por_bioma_2020_2025.csv",
+      "path": "dados/col11/areas_por_bioma_2020_2025.csv",
+      "dataset": "col11",
+      "description": "Crop area by biome, year and class on the same grid: 6 years × 7 slices (6 biomes plus Brasil) × 3 records (classes 19, 36 and total).",
+      "rows": 126,
+      "columns": [
+        "ano",
+        "bioma",
+        "classe_id",
+        "classe_nome",
+        "pixels",
+        "area_ha",
+        "area_km2"
+      ],
+      "period": "2020-2025",
+      "method": "Pixel counting on the Brazil Albers equal-area grid (EPSG:10857, 30 m, 900 m² per pixel) with the biome mask rasterized on the same grid.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "sidra-automation MapBiomas Collection 11 pipeline (annual 30 m mosaics; rasters not distributed)"
+      ],
+      "sha256": "d0d422915f6d2f4e189bb900febb6ef96eb06493eea99f3a443d6f3b72765955",
+      "bytes": 8406
+    },
+    {
+      "id": "col11/classes_col11.csv",
+      "path": "dados/col11/classes_col11.csv",
+      "dataset": "col11",
+      "description": "Collection 11 legend: original code, name, colour, validity and how each class maps into the synthetic crop classes 19 and 36.",
+      "rows": 33,
+      "columns": [
+        "codigo",
+        "nome",
+        "hex",
+        "status",
+        "fora_legenda_classica",
+        "cor_oficial",
+        "observado_nos_rasteres",
+        "observacao"
+      ],
+      "period": "2020-2025",
+      "method": "Legend mapping from Collection 11 class codes to the synthetic crop classes used by the area tables.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "MapBiomas Collection 11 legend"
+      ],
+      "sha256": "0414845903058df555705dcedf58a68813382104c8a4ce55c55c3a65d42a5edc",
+      "bytes": 1794
+    },
+    {
+      "id": "sidra/pam_biome_series_2000_2025.csv",
+      "path": "dados/sidra/pam_biome_series_2000_2025.csv",
+      "dataset": "sidra",
+      "description": "PAM crop area allocated to the six Brazilian biomes by areal weighting, 2000-2025, with a per-year Brazil aggregate (sum of the six biome rows). Planted and harvested area in hectares and Mha, plus their difference.",
+      "rows": 182,
+      "columns": [
+        "year",
+        "biome",
+        "planted_ha",
+        "harvested_ha",
+        "planted_mha",
+        "harvested_mha",
+        "diff_mha",
+        "diff_pct"
+      ],
+      "period": "2000-2025",
+      "method": "Areal weighting: each municipal PAM total split across biomes by the fraction of the municipality area in each biome (w_ij = a_ij / Σ_k a_ik, Σ_j w_ij = 1); the Brazil row is the sum of the six biome rows.",
+      "license": "public domain",
+      "source": [
+        "estatisticas_biomas/ponderado/csv_por_ano/estatisticas_ponderado_<year>.csv",
+        "dados_sidra/agricultura_brasil/PB_<year>_API.csv"
+      ],
+      "sha256": "8f22a302a8b0fe96f5f7498d717f523da619d98fd930af23c6c0817cdd5b0665",
+      "bytes": 13532
+    },
+    {
+      "id": "sidra/pam_mb_comparison_2020_2025.csv",
+      "path": "dados/sidra/pam_mb_comparison_2020_2025.csv",
+      "dataset": "sidra",
+      "description": "PAM vs MapBiomas crop area by territory and year, 2020-2025: 7 territories (6 biomes plus Brasil) × 6 years. Verbatim copy of the article comparison table.",
+      "rows": 42,
+      "columns": [
+        "ano",
+        "bioma",
+        "pam_plantada_ha",
+        "pam_colhida_ha",
+        "mb_total_ha",
+        "razao_plantada_mb",
+        "razao_colhida_mb",
+        "diff_pct_plantada",
+        "indice_pam_2020",
+        "indice_mb_2020"
+      ],
+      "period": "2020-2025",
+      "method": "Verbatim copy of the article comparison table; nothing recomputed.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/comparacao/dados/comparacao_pam_mb_2020_2025.csv"
+      ],
+      "sha256": "b12a956a69ab6afb67bf27d79edec30707492efab415bc31e33f4ba52bdd6808",
+      "bytes": 4842
+    },
+    {
+      "id": "sidra/sensitivity_series_by_biome.csv",
+      "path": "dados/sidra/sensitivity_series_by_biome.csv",
+      "dataset": "sidra",
+      "description": "Planted vs harvested PAM area by biome and year, 2000-2025, in Mha with absolute and relative difference; 6 biomes plus a Brazil row per year. Verbatim copy.",
+      "rows": 182,
+      "columns": [
+        "year",
+        "biome",
+        "planted_mha",
+        "harvested_mha",
+        "diff_mha",
+        "diff_pct"
+      ],
+      "period": "2000-2025",
+      "method": "Verbatim copy of the sensitivity series; nothing recomputed.",
+      "license": "public domain",
+      "source": [
+        "graphics_SBSR_2027/sensibilidade/dados/series_duplas_bioma_ano.csv"
+      ],
+      "sha256": "8bab308dd95a134da670eb7b04af8989d25891fb9baecf371750337d2c247a1a",
+      "bytes": 9390
+    },
+    {
+      "id": "sidra/sensitivity_gap_by_year.csv",
+      "path": "dados/sidra/sensitivity_gap_by_year.csv",
+      "dataset": "sidra",
+      "description": "National and biome-level planted minus harvested gap by year, 2000-2025, in hectares and percent of planted area. Verbatim copy.",
+      "rows": 182,
+      "columns": [
+        "year",
+        "biome",
+        "gap_ha",
+        "gap_pct"
+      ],
+      "period": "2000-2025",
+      "method": "Verbatim copy of the sensitivity gap table; nothing recomputed.",
+      "license": "public domain",
+      "source": [
+        "graphics_SBSR_2027/sensibilidade/dados/gap_by_year.csv"
+      ],
+      "sha256": "8c852b15bfa5aadd62eb2631f05ab51c14351c3bb016978f0266fac854479ade",
+      "bytes": 6685
+    },
+    {
+      "id": "sidra/sensitivity_ratio_planted_harvested.csv",
+      "path": "dados/sidra/sensitivity_ratio_planted_harvested.csv",
+      "dataset": "sidra",
+      "description": "PAM/MapBiomas crop-area ratio computed with planted and with harvested area, 2020-2025, with the absolute and relative shift. Ratios are fractional (Pampa 2020 is below 1). Verbatim copy.",
+      "rows": 42,
+      "columns": [
+        "year",
+        "biome",
+        "ratio_planted",
+        "ratio_harvested",
+        "delta_abs",
+        "delta_pct"
+      ],
+      "period": "2020-2025",
+      "method": "Verbatim copy of the sensitivity ratio table; ratios are PAM area divided by MapBiomas crop area, not percentages.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/sensibilidade/dados/sensitivity_ratio.csv"
+      ],
+      "sha256": "0e16a0808519c94f4f2670345e8977a915796ee0654f41867da3bdef4a932689",
+      "bytes": 2186
+    },
+    {
+      "id": "sidra/sensitivity_municipal_equality.csv",
+      "path": "dados/sidra/sensitivity_municipal_equality.csv",
+      "dataset": "sidra",
+      "description": "Municipal parity between planted and harvested area, 2000-2025: valid municipalities, equal share, and the national relative difference. Verbatim copy.",
+      "rows": 26,
+      "columns": [
+        "year",
+        "n_valid",
+        "n_equal",
+        "pct_municipalities",
+        "pct_of_planted_area",
+        "sum_planted_ha",
+        "sum_harvested_ha",
+        "rel_diff_total_pct"
+      ],
+      "period": "2000-2025",
+      "method": "Verbatim copy of the municipal parity table; nothing recomputed.",
+      "license": "public domain",
+      "source": [
+        "graphics_SBSR_2027/sensibilidade/dados/municipal_equality_by_year.csv"
+      ],
+      "sha256": "58edfebcc48f9a89c0048ca8774624c5df1cd460000854e92ca905eda4807710",
+      "bytes": 2089
+    },
+    {
+      "id": "figures/figC02b_niveis_com_gap_Mha.png",
+      "path": "figuras/figC02b_niveis_com_gap_Mha.png",
+      "dataset": "figures",
+      "description": "Article Figure 2: PAM and MapBiomas crop-area levels with the gap, in Mha. Raster master at 2077×1896 px, 300 dpi, white background.",
+      "rows": null,
+      "columns": null,
+      "period": "2020-2025",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/comparacao/gerar_graficos_comparacao.py from the areal-weighted PAM series and the MapBiomas crop-area table.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/comparacao/figuras/figC02b_niveis_com_gap_Mha.png"
+      ],
+      "sha256": "df737f7e1aaf52bb0fa3c97a13427a7d59fe95efeef8ec20f61bec1f5dcea74b",
+      "bytes": 298441,
+      "format": "png",
+      "width_px": 2077,
+      "height_px": 1896,
+      "variants": [
+        {
+          "width": 400,
+          "height": 365,
+          "path": "figuras/figC02b_niveis_com_gap_Mha-400.png",
+          "bytes": 27339,
+          "sha256": "0971e28691a7fc4db777fdf9bc72eea62d1246db976c94ab0cccccd3c67e875d"
+        },
+        {
+          "width": 800,
+          "height": 730,
+          "path": "figuras/figC02b_niveis_com_gap_Mha-800.png",
+          "bytes": 63427,
+          "sha256": "678521fd75868006a79df8e368823dce8a4fbf85c2f3a4a0de063c571aef61d6"
+        },
+        {
+          "width": 1600,
+          "height": 1461,
+          "path": "figuras/figC02b_niveis_com_gap_Mha-1600.png",
+          "bytes": 161605,
+          "sha256": "fca1a2fd66a604cd4fd446aa73d192c625520af19938396715c55fdb391c8272"
+        }
+      ],
+      "srcset": "figuras/figC02b_niveis_com_gap_Mha-400.png 400w, figuras/figC02b_niveis_com_gap_Mha-800.png 800w, figuras/figC02b_niveis_com_gap_Mha-1600.png 1600w",
+      "default_width": 1600
+    },
+    {
+      "id": "figures/figC02b_niveis_com_gap_Mha.pdf",
+      "path": "figuras/figC02b_niveis_com_gap_Mha.pdf",
+      "dataset": "figures",
+      "description": "Vector version of Figure 2 (levels plus gap, Mha). MediaBox 498.659×455.466 pt.",
+      "rows": null,
+      "columns": null,
+      "period": "2020-2025",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/comparacao/gerar_graficos_comparacao.py from the areal-weighted PAM series and the MapBiomas crop-area table.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/comparacao/figuras/figC02b_niveis_com_gap_Mha.pdf"
+      ],
+      "sha256": "ea065a2205602341346f8f048d8c991389145e8d1b94dbdd22d637b7d0ba5ac2",
+      "bytes": 21684,
+      "format": "pdf"
+    },
+    {
+      "id": "figures/figC01b_razao_pam_mb.png",
+      "path": "figuras/figC01b_razao_pam_mb.png",
+      "dataset": "figures",
+      "description": "Article Figure 3: PAM/MapBiomas crop-area ratio by biome and year (fractional scale, not clipped to 0-100%). Raster master at 975×828 px, 300 dpi, white background.",
+      "rows": null,
+      "columns": null,
+      "period": "2020-2025",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/comparacao/gerar_graficos_comparacao.py from the areal-weighted PAM series and the MapBiomas crop-area table.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/comparacao/figuras/figC01b_razao_pam_mb.png"
+      ],
+      "sha256": "4864b2df29b6a025d5e3a8b2a078d29c0eb0e1592118a303b795c1429a25718e",
+      "bytes": 78263,
+      "format": "png",
+      "width_px": 975,
+      "height_px": 828,
+      "variants": [
+        {
+          "width": 400,
+          "height": 340,
+          "path": "figuras/figC01b_razao_pam_mb-400.png",
+          "bytes": 18266,
+          "sha256": "ccc7aca180a9d36481a2ced114b59b173b0e1bbd0340ed79aaab3eac974d2d8b"
+        },
+        {
+          "width": 800,
+          "height": 679,
+          "path": "figuras/figC01b_razao_pam_mb-800.png",
+          "bytes": 44723,
+          "sha256": "1626075e36042792daea2bb8b5bc973f09dd71ad34f0e38745ed291bcb1bb8c8"
+        }
+      ],
+      "srcset": "figuras/figC01b_razao_pam_mb-400.png 400w, figuras/figC01b_razao_pam_mb-800.png 800w",
+      "default_width": 800
+    },
+    {
+      "id": "figures/figC01b_razao_pam_mb.pdf",
+      "path": "figuras/figC01b_razao_pam_mb.pdf",
+      "dataset": "figures",
+      "description": "Vector version of Figure 3 (PAM/MapBiomas ratio). MediaBox 234.176×199.123 pt.",
+      "rows": null,
+      "columns": null,
+      "period": "2020-2025",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/comparacao/gerar_graficos_comparacao.py from the areal-weighted PAM series and the MapBiomas crop-area table.",
+      "license": "CC BY-SA 4.0",
+      "source": [
+        "graphics_SBSR_2027/comparacao/figuras/figC01b_razao_pam_mb.pdf"
+      ],
+      "sha256": "16e7a567a10978ce4925387cfcf0e51009106b78d5636ee0ccf098b4648f4db6",
+      "bytes": 15845,
+      "format": "pdf"
+    }
+  ]
+}

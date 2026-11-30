@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PAM vs MapBiomas crop area, 2020–2025 — SBSR 2027</title>
+<meta name="description" content="PAM planted and harvested area against MapBiomas Collection 11 crop area for seven territories (the six biomes plus Brazil) and six years, with the PAM/MapBiomas ratio, the excess of PAM over MapBiomas, and both series indexed to 2020 = 100.">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="container">
+    <p class="eyebrow">Table · PAM/IBGE vs MapBiomas</p>
+    <h1>PAM vs MapBiomas crop area, 2020–2025</h1>
+    <p class="lead">PAM planted and harvested area against MapBiomas Collection 11 crop area for seven territories (the six biomes plus Brazil) and six years, with the PAM/MapBiomas ratio, the excess of PAM over MapBiomas, and both series indexed to 2020 = 100.</p>
+    <p class="resumo">42 rows · 10 columns · 2020–2025 ·
+    <a href="../dados/sidra/pam_mb_comparison_2020_2025.csv">download raw CSV</a></p>
+  </div>
+</header>
+<main>
+  <div class="container">
+    <a class="back" href="../index.html">← All data</a>
+    <div class="ferramentas">
+      <label for="filter">Filter</label>
+      <input id="filter" type="search" placeholder="Type to filter rows…" autocomplete="off">
+      <span id="counter" class="contador" aria-live="polite">42 rows</span>
+    </div>
+    <p class="dica">The filter ignores case and accents and searches every column.
+    Cell values are reproduced exactly as published in
+    <a href="../dados/sidra/pam_mb_comparison_2020_2025.csv">pam_mb_comparison_2020_2025.csv</a>, including Portuguese labels and ASCII
+    spellings; numbers are formatted for display with English separators. The CSV
+    header, in file order, is <code>ano,bioma,pam_plantada_ha,pam_colhida_ha,mb_total_ha,razao_plantada_mb,razao_colhida_mb,diff_pct_plantada,indice_pam_2020,indice_mb_2020</code>.</p>
+    <div class="tabela-wrap" tabindex="0"><table id="table">
+      <caption>PAM and MapBiomas crop area by territory and year, 2020–2025.</caption>
+      <thead><tr><th scope="col">Year</th><th scope="col">Territory</th><th scope="col">PAM planted (ha)</th><th scope="col">PAM harvested (ha)</th><th scope="col">MapBiomas (ha)</th><th scope="col">Ratio, planted / MapBiomas</th><th scope="col">Ratio, harvested / MapBiomas</th><th scope="col">PAM excess over MapBiomas (%)</th><th scope="col">PAM index (2020 = 100)</th><th scope="col">MapBiomas index (2020 = 100)</th></tr></thead>
+      <tbody><tr data-search="2020 Cerrado 32768182.620404 32740222.164320 26293333.140000 1.246254 1.245191 24.625442 100.000000 100.000000"><td class="num">2020</td><td>Cerrado</td><td class="num">32,768,182.62</td><td class="num">32,740,222.16</td><td class="num">26,293,333.14</td><td class="num">1.246</td><td class="num">1.245</td><td class="num">24.63</td><td class="num">100.000</td><td class="num">100.000</td></tr><tr data-search="2020 Mata Atlântica 28698576.166402 28661595.035504 21278825.640000 1.348692 1.346954 34.869173 100.000000 100.000000"><td class="num">2020</td><td>Mata Atlântica</td><td class="num">28,698,576.17</td><td class="num">28,661,595.04</td><td class="num">21,278,825.64</td><td class="num">1.349</td><td class="num">1.347</td><td class="num">34.87</td><td class="num">100.000</td><td class="num">100.000</td></tr><tr data-search="2020 Amazônia 11682551.661092 11660607.127890 7419181.230000 1.574642 1.571684 57.464163 100.000000 100.000000"><td class="num">2020</td><td>Amazônia</td><td class="num">11,682,551.66</td><td class="num">11,660,607.13</td><td class="num">7,419,181.23</td><td class="num">1.575</td><td class="num">1.572</td><td class="num">57.46</td><td class="num">100.000</td><td class="num">100.000</td></tr><tr data-search="2020 Pampa 5898543.035609 5877307.457145 6143503.500000 0.960127 0.956670 -3.987309 100.000000 100.000000"><td class="num">2020</td><td>Pampa</td><td class="num">5,898,543.04</td><td class="num">5,877,307.46</td><td class="num">6,143,503.50</td><td class="num">0.960</td><td class="num">0.957</td><td class="num">-3.99</td><td class="num">100.000</td><td class="num">100.000</td></tr><tr data-search="2020 Caatinga 4177205.857156 4027394.592353 1835137.890000 2.276235 2.194601 127.623542 100.000000 100.000000"><td class="num">2020</td><td>Caatinga</td><td class="num">4,177,205.86</td><td class="num">4,027,394.59</td><td class="num">1,835,137.89</td><td class="num">2.276</td><td class="num">2.195</td><td class="num">127.62</td><td class="num">100.000</td><td class="num">100.000</td></tr><tr data-search="2020 Pantanal 159806.659338 159775.622788 10034.460000 15.925786 15.922693 1492.578568 100.000000 100.000000"><td class="num">2020</td><td>Pantanal</td><td class="num">159,806.66</td><td class="num">159,775.62</td><td class="num">10,034.46</td><td class="num">15.926</td><td class="num">15.923</td><td class="num">1,492.58</td><td class="num">100.000</td><td class="num">100.000</td></tr><tr data-search="2020 Brasil (total) 83384866.000000 83126902.000000 62980015.860000 1.323989 1.319893 32.398928 100.000000 100.000000"><td class="num">2020</td><td>Brasil (total)</td><td class="num">83,384,866.00</td><td class="num">83,126,902.00</td><td class="num">62,980,015.86</td><td class="num">1.324</td><td class="num">1.320</td><td class="num">32.40</td><td class="num">100.000</td><td class="num">100.000</td></tr><tr data-search="2021 Cerrado 34405080.257432 34159878.686065 26515104.480000 1.297565 1.288318 29.756533 104.995387 100.843451"><td class="num">2021</td><td>Cerrado</td><td class="num">34,405,080.26</td><td class="num">34,159,878.69</td><td class="num">26,515,104.48</td><td class="num">1.298</td><td class="num">1.288</td><td class="num">29.76</td><td class="num">104.995</td><td class="num">100.843</td></tr><tr data-search="2021 Mata Atlântica 29373567.103584 29132705.496877 21312055.800000 1.378261 1.366959 37.826061 102.352001 100.156165"><td class="num">2021</td><td>Mata Atlântica</td><td class="num">29,373,567.10</td><td class="num">29,132,705.50</td><td class="num">21,312,055.80</td><td class="num">1.378</td><td class="num">1.367</td><td class="num">37.83</td><td class="num">102.352</td><td class="num">100.156</td></tr><tr data-search="2021 Amazônia 12199539.563729 12184534.053306 7580131.110000 1.609410 1.607431 60.941010 104.425300 102.169375"><td class="num">2021</td><td>Amazônia</td><td class="num">12,199,539.56</td><td class="num">12,184,534.05</td><td class="num">7,580,131.11</td><td class="num">1.609</td><td class="num">1.607</td><td class="num">60.94</td><td class="num">104.425</td><td class="num">102.169</td></tr><tr data-search="2021 Pampa 6175306.121425 6172220.797166 6163911.990000 1.001849 1.001348 0.184852 104.692058 100.332196"><td class="num">2021</td><td>Pampa</td><td class="num">6,175,306.12</td><td class="num">6,172,220.80</td><td class="num">6,163,911.99</td><td class="num">1.002</td><td class="num">1.001</td><td class="num">0.18</td><td class="num">104.692</td><td class="num">100.332</td></tr><tr data-search="2021 Caatinga 4169817.695601 3845034.821649 1847548.440000 2.256946 2.081155 125.694634 99.823131 100.676273"><td class="num">2021</td><td>Caatinga</td><td class="num">4,169,817.70</td><td class="num">3,845,034.82</td><td class="num">1,847,548.44</td><td class="num">2.257</td><td class="num">2.081</td><td class="num">125.69</td><td class="num">99.823</td><td class="num">100.676</td></tr><tr data-search="2021 Pantanal 172211.258229 170298.144937 10093.500000 17.061600 16.872061 1606.159986 107.762254 100.588372"><td class="num">2021</td><td>Pantanal</td><td class="num">172,211.26</td><td class="num">170,298.14</td><td class="num">10,093.50</td><td class="num">17.062</td><td class="num">16.872</td><td class="num">1,606.16</td><td class="num">107.762</td><td class="num">100.588</td></tr><tr data-search="2021 Brasil (total) 86495522.000000 85664672.000000 63428845.320000 1.363662 1.350563 36.366225 103.730480 100.712654"><td class="num">2021</td><td>Brasil (total)</td><td class="num">86,495,522.00</td><td class="num">85,664,672.00</td><td class="num">63,428,845.32</td><td class="num">1.364</td><td class="num">1.351</td><td class="num">36.37</td><td class="num">103.730</td><td class="num">100.713</td></tr><tr data-search="2022 Cerrado 36493895.216860 36412121.908794 26894518.380000 1.356927 1.353886 35.692689 111.369909 102.286455"><td class="num">2022</td><td>Cerrado</td><td class="num">36,493,895.22</td><td class="num">36,412,121.91</td><td class="num">26,894,518.38</td><td class="num">1.357</td><td class="num">1.354</td><td class="num">35.69</td><td class="num">111.370</td><td class="num">102.286</td></tr><tr data-search="2022 Mata Atlântica 30464445.014326 30279743.938675 21395825.820000 1.423850 1.415217 42.384993 106.153158 100.549843"><td class="num">2022</td><td>Mata Atlântica</td><td class="num">30,464,445.01</td><td class="num">30,279,743.94</td><td class="num">21,395,825.82</td><td class="num">1.424</td><td class="num">1.415</td><td class="num">42.38</td><td class="num">106.153</td><td class="num">100.550</td></tr><tr data-search="2022 Amazônia 13198070.060831 13187930.709227 7805741.040000 1.690816 1.689517 69.081577 112.972495 105.210276"><td class="num">2022</td><td>Amazônia</td><td class="num">13,198,070.06</td><td class="num">13,187,930.71</td><td class="num">7,805,741.04</td><td class="num">1.691</td><td class="num">1.690</td><td class="num">69.08</td><td class="num">112.972</td><td class="num">105.210</td></tr><tr data-search="2022 Pampa 6631529.843581 6469020.260090 6011765.820000 1.103092 1.076060 10.309184 112.426574 97.855659"><td class="num">2022</td><td>Pampa</td><td class="num">6,631,529.84</td><td class="num">6,469,020.26</td><td class="num">6,011,765.82</td><td class="num">1.103</td><td class="num">1.076</td><td class="num">10.31</td><td class="num">112.427</td><td class="num">97.856</td></tr><tr data-search="2022 Caatinga 4295716.269074 4045589.672888 1853477.730000 2.317652 2.182702 131.765195 102.837074 100.999371"><td class="num">2022</td><td>Caatinga</td><td class="num">4,295,716.27</td><td class="num">4,045,589.67</td><td class="num">1,853,477.73</td><td class="num">2.318</td><td class="num">2.183</td><td class="num">131.77</td><td class="num">102.837</td><td class="num">100.999</td></tr><tr data-search="2022 Pantanal 218832.595328 218457.510327 10054.710000 21.764188 21.726883 2076.418766 136.935842 100.201805"><td class="num">2022</td><td>Pantanal</td><td class="num">218,832.60</td><td class="num">218,457.51</td><td class="num">10,054.71</td><td class="num">21.764</td><td class="num">21.727</td><td class="num">2,076.42</td><td class="num">136.936</td><td class="num">100.202</td></tr><tr data-search="2022 Brasil (total) 91302489.000000 90612864.000000 63971383.500000 1.427240 1.416459 42.723956 109.495276 101.574099"><td class="num">2022</td><td>Brasil (total)</td><td class="num">91,302,489.00</td><td class="num">90,612,864.00</td><td class="num">63,971,383.50</td><td class="num">1.427</td><td class="num">1.416</td><td class="num">42.72</td><td class="num">109.495</td><td class="num">101.574</td></tr><tr data-search="2023 Cerrado 39071315.080087 39065295.397198 27270838.170000 1.432714 1.432493 43.271413 119.235527 103.717692"><td class="num">2023</td><td>Cerrado</td><td class="num">39,071,315.08</td><td class="num">39,065,295.40</td><td class="num">27,270,838.17</td><td class="num">1.433</td><td class="num">1.432</td><td class="num">43.27</td><td class="num">119.236</td><td class="num">103.718</td></tr><tr data-search="2023 Mata Atlântica 30730279.507970 30672860.032681 21403617.930000 1.435752 1.433069 43.575164 107.079457 100.586462"><td class="num">2023</td><td>Mata Atlântica</td><td class="num">30,730,279.51</td><td class="num">30,672,860.03</td><td class="num">21,403,617.93</td><td class="num">1.436</td><td class="num">1.433</td><td class="num">43.58</td><td class="num">107.079</td><td class="num">100.586</td></tr><tr data-search="2023 Amazônia 15045831.985873 15025661.953661 8108372.250000 1.855592 1.853105 85.559216 128.788919 109.289314"><td class="num">2023</td><td>Amazônia</td><td class="num">15,045,831.99</td><td class="num">15,025,661.95</td><td class="num">8,108,372.25</td><td class="num">1.856</td><td class="num">1.853</td><td class="num">85.56</td><td class="num">128.789</td><td class="num">109.289</td></tr><tr data-search="2023 Pampa 6741738.472944 6713676.360806 5909683.860000 1.140795 1.136047 14.079511 114.294978 96.194034"><td class="num">2023</td><td>Pampa</td><td class="num">6,741,738.47</td><td class="num">6,713,676.36</td><td class="num">5,909,683.86</td><td class="num">1.141</td><td class="num">1.136</td><td class="num">14.08</td><td class="num">114.295</td><td class="num">96.194</td></tr><tr data-search="2023 Caatinga 4408319.518269 4049894.081456 1861273.980000 2.368442 2.175872 136.844203 105.532733 101.424203"><td class="num">2023</td><td>Caatinga</td><td class="num">4,408,319.52</td><td class="num">4,049,894.08</td><td class="num">1,861,273.98</td><td class="num">2.368</td><td class="num">2.176</td><td class="num">136.84</td><td class="num">105.533</td><td class="num">101.424</td></tr><tr data-search="2023 Pantanal 203071.434858 203055.174198 10033.380000 20.239584 20.237963 1923.958376 127.073199 99.989237"><td class="num">2023</td><td>Pantanal</td><td class="num">203,071.43</td><td class="num">203,055.17</td><td class="num">10,033.38</td><td class="num">20.240</td><td class="num">20.238</td><td class="num">1,923.96</td><td class="num">127.073</td><td class="num">99.989</td></tr><tr data-search="2023 Brasil (total) 96200556.000000 95730443.000000 64563819.570000 1.490007 1.482726 49.000720 115.369324 102.514772"><td class="num">2023</td><td>Brasil (total)</td><td class="num">96,200,556.00</td><td class="num">95,730,443.00</td><td class="num">64,563,819.57</td><td class="num">1.490</td><td class="num">1.483</td><td class="num">49.00</td><td class="num">115.369</td><td class="num">102.515</td></tr><tr data-search="2024 Cerrado 39596353.178069 39474260.698336 27720743.490000 1.428402 1.423997 42.840156 120.837807 105.428792"><td class="num">2024</td><td>Cerrado</td><td class="num">39,596,353.18</td><td class="num">39,474,260.70</td><td class="num">27,720,743.49</td><td class="num">1.428</td><td class="num">1.424</td><td class="num">42.84</td><td class="num">120.838</td><td class="num">105.429</td></tr><tr data-search="2024 Mata Atlântica 30560213.035035 30348816.062129 21616594.650000 1.413739 1.403959 41.373854 106.486861 101.587348"><td class="num">2024</td><td>Mata Atlântica</td><td class="num">30,560,213.04</td><td class="num">30,348,816.06</td><td class="num">21,616,594.65</td><td class="num">1.414</td><td class="num">1.404</td><td class="num">41.37</td><td class="num">106.487</td><td class="num">101.587</td></tr><tr data-search="2024 Amazônia 15760470.933449 15718811.348912 8319100.770000 1.894492 1.889484 89.449213 134.906067 112.129634"><td class="num">2024</td><td>Amazônia</td><td class="num">15,760,470.93</td><td class="num">15,718,811.35</td><td class="num">8,319,100.77</td><td class="num">1.894</td><td class="num">1.889</td><td class="num">89.45</td><td class="num">134.906</td><td class="num">112.130</td></tr><tr data-search="2024 Pampa 6724044.809968 6509911.876216 5670322.380000 1.185831 1.148067 18.583113 113.995011 92.297862"><td class="num">2024</td><td>Pampa</td><td class="num">6,724,044.81</td><td class="num">6,509,911.88</td><td class="num">5,670,322.38</td><td class="num">1.186</td><td class="num">1.148</td><td class="num">18.58</td><td class="num">113.995</td><td class="num">92.298</td></tr><tr data-search="2024 Caatinga 4409114.383803 4129439.666824 1869165.990000 2.358867 2.209242 135.886722 105.551762 101.854253"><td class="num">2024</td><td>Caatinga</td><td class="num">4,409,114.38</td><td class="num">4,129,439.67</td><td class="num">1,869,165.99</td><td class="num">2.359</td><td class="num">2.209</td><td class="num">135.89</td><td class="num">105.552</td><td class="num">101.854</td></tr><tr data-search="2024 Pantanal 234972.659675 234185.347582 10135.530000 23.183066 23.105387 2218.306588 147.035587 101.007229"><td class="num">2024</td><td>Pantanal</td><td class="num">234,972.66</td><td class="num">234,185.35</td><td class="num">10,135.53</td><td class="num">23.183</td><td class="num">23.105</td><td class="num">2,218.31</td><td class="num">147.036</td><td class="num">101.007</td></tr><tr data-search="2024 Brasil (total) 97285169.000000 96415425.000000 65206062.810000 1.491965 1.478627 49.196508 116.670055 103.534529"><td class="num">2024</td><td>Brasil (total)</td><td class="num">97,285,169.00</td><td class="num">96,415,425.00</td><td class="num">65,206,062.81</td><td class="num">1.492</td><td class="num">1.479</td><td class="num">49.20</td><td class="num">116.670</td><td class="num">103.535</td></tr><tr data-search="2025 Cerrado 41902911.222834 41875453.500473 28239931.890000 1.483818 1.482845 48.381772 127.876824 107.403393"><td class="num">2025</td><td>Cerrado</td><td class="num">41,902,911.22</td><td class="num">41,875,453.50</td><td class="num">28,239,931.89</td><td class="num">1.484</td><td class="num">1.483</td><td class="num">48.38</td><td class="num">127.877</td><td class="num">107.403</td></tr><tr data-search="2025 Mata Atlântica 30878520.652331 30810848.292781 21913349.940000 1.409119 1.406031 40.911913 107.596002 102.981952"><td class="num">2025</td><td>Mata Atlântica</td><td class="num">30,878,520.65</td><td class="num">30,810,848.29</td><td class="num">21,913,349.94</td><td class="num">1.409</td><td class="num">1.406</td><td class="num">40.91</td><td class="num">107.596</td><td class="num">102.982</td></tr><tr data-search="2025 Amazônia 17092184.443141 17078393.922919 8647594.290000 1.976525 1.974930 97.652478 146.305233 116.557259"><td class="num">2025</td><td>Amazônia</td><td class="num">17,092,184.44</td><td class="num">17,078,393.92</td><td class="num">8,647,594.29</td><td class="num">1.977</td><td class="num">1.975</td><td class="num">97.65</td><td class="num">146.305</td><td class="num">116.557</td></tr><tr data-search="2025 Pampa 6829885.138934 6817115.464585 5820433.470000 1.173432 1.171238 17.343239 115.789358 94.741274"><td class="num">2025</td><td>Pampa</td><td class="num">6,829,885.14</td><td class="num">6,817,115.46</td><td class="num">5,820,433.47</td><td class="num">1.173</td><td class="num">1.171</td><td class="num">17.34</td><td class="num">115.789</td><td class="num">94.741</td></tr><tr data-search="2025 Caatinga 4442649.820490 3858684.355478 1877995.890000 2.365633 2.054682 136.563341 106.354582 102.335410"><td class="num">2025</td><td>Caatinga</td><td class="num">4,442,649.82</td><td class="num">3,858,684.36</td><td class="num">1,877,995.89</td><td class="num">2.366</td><td class="num">2.055</td><td class="num">136.56</td><td class="num">106.355</td><td class="num">102.335</td></tr><tr data-search="2025 Pantanal 206012.722269 205981.463764 11146.770000 18.481831 18.479027 1748.183126 128.913728 111.084901"><td class="num">2025</td><td>Pantanal</td><td class="num">206,012.72</td><td class="num">205,981.46</td><td class="num">11,146.77</td><td class="num">18.482</td><td class="num">18.479</td><td class="num">1,748.18</td><td class="num">128.914</td><td class="num">111.085</td></tr><tr data-search="2025 Brasil (total) 101352164.000000 100646477.000000 66510452.250000 1.523853 1.513243 52.385318 121.547433 105.605645"><td class="num">2025</td><td>Brasil (total)</td><td class="num">101,352,164.00</td><td class="num">100,646,477.00</td><td class="num">66,510,452.25</td><td class="num">1.524</td><td class="num">1.513</td><td class="num">52.39</td><td class="num">121.547</td><td class="num">105.606</td></tr></tbody>
+    </table></div>
+
+    <section class="aviso proveniencia" aria-labelledby="provenance">
+      <h2 id="provenance">Provenance</h2>
+      <dl>
+        <dt>Table</dt>
+        <dd>PAM vs MapBiomas crop area, 2020–2025</dd>
+        <dt>Period</dt>
+        <dd>2020–2025 (6 years)</dd>
+        <dt>Source</dt>
+        <dd>IBGE/SIDRA table 5457 (PAM, areal-weighted) and MapBiomas
+        Collection 11 (crop classes 19 and 36)</dd>
+        <dt>Aggregation</dt>
+        <dd>Verbatim copy of the article comparison table: PAM biome estimates
+        against MapBiomas crop area for the six biomes and their sum, with the
+        published ratios and indices. Nothing was recomputed for this page.</dd>
+        <dt>License</dt>
+        <dd>CC BY-SA 4.0 (derivative of MapBiomas Collection 11)</dd>
+        <dt>Consolidated</dt>
+        <dd>30 November 2026</dd>
+        <dt>File</dt>
+        <dd><code>pam_mb_comparison_2020_2025.csv</code> — 42 rows × 10 columns ·
+        SHA-256 <code>b12a956a69ab</code> ·
+        <a href="../dados/checksums.sha256">checksums.sha256</a></dd>
+      </dl>
+      <p>Field map: <code>ano</code> = year; <code>bioma</code> = territory, where
+      <code>Brasil (total)</code> = Brazil total (sum of the six biomes);
+      <code>pam_plantada_ha</code> = PAM planted area (ha);
+      <code>pam_colhida_ha</code> = PAM harvested area (ha);
+      <code>mb_total_ha</code> = MapBiomas crop area (ha);
+      <code>razao_plantada_mb</code> = PAM planted area ÷ MapBiomas area
+      (fractional ratio); <code>razao_colhida_mb</code> = PAM harvested area ÷
+      MapBiomas area (fractional ratio); <code>diff_pct_plantada</code> = PAM
+      above MapBiomas (%); <code>indice_pam_2020</code> = PAM index
+      (2020 = 100); <code>indice_mb_2020</code> = MapBiomas index (2020 = 100).</p>
+    </section>
+  </div>
+</main>
+
+<footer class="rodape">
+  <div class="container">
+    <p><strong>Attribution.</strong> MapBiomas-derived data follow the terms of
+    Collection 11 (see <a href="https://mapbiomas.org">mapbiomas.org</a>); this
+    derivative work is distributed under
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>.
+    SIDRA/PAM (IBGE) data are public. Pipeline code available on request.</p>
+    <p>Dataset license: <a href="../licenca.html">CC BY-SA 4.0</a>.
+    Consolidated on 30 November 2026.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var input = document.getElementById('filter');
+  if (!input) return;
+  var rows = Array.prototype.slice.call(document.querySelectorAll('#table tbody tr'));
+  var counter = document.getElementById('counter');
+  var total = rows.length;
+  function normalize(s) {
+    return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  }
+  var entries = rows.map(function (tr) {
+    return { tr: tr, key: normalize(tr.getAttribute('data-search') || '') };
+  });
+  input.addEventListener('input', function () {
+    var q = normalize(input.value.trim());
+    var visible = 0;
+    entries.forEach(function (entry) {
+      var match = !q || entry.key.indexOf(q) !== -1;
+      entry.tr.hidden = !match;
+      if (match) visible += 1;
+    });
+    counter.firstChild.nodeValue = visible + ' of ' + total + ' rows';
+  });
+})();
+</script>
+
+</body>
+</html>

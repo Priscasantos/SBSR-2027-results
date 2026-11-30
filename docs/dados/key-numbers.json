@@ -1,0 +1,458 @@
+{
+  "title": "Key numbers cited on the SBSR 2027 results site",
+  "site": "https://priscasantos.github.io/SBSR-2027-results/",
+  "consolidated": "2026-11-30",
+  "note": "One entry per number cited in the site text. 'value' is the number as published in the named CSV or README; 'display' is how the page renders it. Entries whose note says 'derived' are a subtraction or ratio of two published values, not a new estimate; nothing was re-run from the pipeline.",
+  "numbers": [
+    {
+      "id": "pam-planted-2025",
+      "display": "101.35 Mha",
+      "value": 101.352164,
+      "unit": "Mha",
+      "period": "2025",
+      "source": "docs/dados/sidra/pam_biome_series_2000_2025.csv, row year=2025 biome=Brazil, column planted_mha",
+      "note": "planted_ha = 101,352,163.99. The Brazil row is the sum of the six biome rows."
+    },
+    {
+      "id": "pam-planted-2020",
+      "display": "83.38 Mha",
+      "value": 83.384866,
+      "unit": "Mha",
+      "period": "2020",
+      "source": "docs/dados/sidra/pam_biome_series_2000_2025.csv, row year=2020 biome=Brazil, column planted_mha",
+      "note": "planted_ha = 83,384,866.01. The page quotes the base of the series as '83 to 101 Mha'."
+    },
+    {
+      "id": "pam-harvested-2025",
+      "display": "100.65 Mha",
+      "value": 100.646477,
+      "unit": "Mha",
+      "period": "2025",
+      "source": "docs/dados/sidra/pam_biome_series_2000_2025.csv, row year=2025 biome=Brazil, column harvested_mha",
+      "note": "harvested_ha = 100,646,476.99."
+    },
+    {
+      "id": "pam-gap-2025-pct",
+      "display": "0.70%",
+      "value": 0.696272,
+      "unit": "%",
+      "period": "2025",
+      "source": "docs/dados/sidra/pam_biome_series_2000_2025.csv, row year=2025 biome=Brazil, column diff_pct",
+      "note": "Planted minus harvested as a share of planted. diff_mha = 0.705687."
+    },
+    {
+      "id": "pam-planted-growth-2020-2025",
+      "display": "+21.55%",
+      "value": 21.547433,
+      "unit": "%",
+      "period": "2020-2025",
+      "source": "docs/dados/sidra/pam_mb_comparison_2020_2025.csv, row ano=2025 bioma=Brasil (total), column indice_pam_2020",
+      "note": "index = 121.547433 (2020 = 100); growth = index - 100. Derived."
+    },
+    {
+      "id": "pam-harvested-growth-2020-2025",
+      "display": "+21.08%",
+      "value": 21.075698,
+      "unit": "%",
+      "period": "2020-2025",
+      "source": "docs/dados/sidra/sensitivity_series_by_biome.csv, rows year=2020 and 2025 biome=Brazil, column harvested_mha",
+      "note": "100,646,477.00 / 83,126,902.00 - 1. The comparison CSV indexes planted area only, so this growth is derived from the two harvested values."
+    },
+    {
+      "id": "pam-mb-ratio-2020",
+      "display": "1.324",
+      "value": 1.323989,
+      "unit": "ratio",
+      "period": "2020",
+      "source": "docs/dados/sidra/pam_mb_comparison_2020_2025.csv, row ano=2020 bioma=Brasil (total), column razao_plantada_mb",
+      "note": "PAM planted area divided by MapBiomas crop area; fractional, not a percentage."
+    },
+    {
+      "id": "pam-mb-ratio-2025",
+      "display": "1.524",
+      "value": 1.523853,
+      "unit": "ratio",
+      "period": "2025",
+      "source": "docs/dados/sidra/pam_mb_comparison_2020_2025.csv, row ano=2025 bioma=Brasil (total), column razao_plantada_mb",
+      "note": "Fractional ratio, 2020 = 1.324."
+    },
+    {
+      "id": "pam-mb-gap-2020",
+      "display": "20.4 Mha",
+      "value": 20.40485014,
+      "unit": "Mha",
+      "period": "2020",
+      "source": "docs/dados/sidra/pam_mb_comparison_2020_2025.csv, row ano=2020 bioma=Brasil (total), columns pam_plantada_ha and mb_total_ha",
+      "note": "83,384,866.00 - 62,980,015.86 = 20,404,850.14 ha. Derived."
+    },
+    {
+      "id": "pam-mb-gap-2025",
+      "display": "34.8 Mha",
+      "value": 34.84171175,
+      "unit": "Mha",
+      "period": "2025",
+      "source": "docs/dados/sidra/pam_mb_comparison_2020_2025.csv, row ano=2025 bioma=Brasil (total), columns pam_plantada_ha and mb_total_ha",
+      "note": "101,352,164.00 - 66,510,452.25 = 34,841,711.75 ha. Derived."
+    },
+    {
+      "id": "pam-mb-gap-2020-pct",
+      "display": "+32.4%",
+      "value": 32.398928,
+      "unit": "%",
+      "period": "2020",
+      "source": "docs/dados/sidra/pam_mb_comparison_2020_2025.csv, row ano=2020 bioma=Brasil (total), column diff_pct_plantada",
+      "note": "PAM above MapBiomas, relative to MapBiomas."
+    },
+    {
+      "id": "pam-mb-gap-2025-pct",
+      "display": "+52.4%",
+      "value": 52.385318,
+      "unit": "%",
+      "period": "2025",
+      "source": "docs/dados/sidra/pam_mb_comparison_2020_2025.csv, row ano=2025 bioma=Brasil (total), column diff_pct_plantada",
+      "note": "PAM above MapBiomas, relative to MapBiomas."
+    },
+    {
+      "id": "spearman-rho",
+      "display": "rho = 1.000",
+      "value": 1.0,
+      "unit": "dimensionless",
+      "period": "2020-2025",
+      "source": "docs/dados/sidra/sensitivity_ratio_planted_harvested.csv, columns ratio_planted and ratio_harvested, all 42 rows",
+      "note": "The six biomes keep the same rank by PAM/MapBiomas ratio under both variables in all six years. Spearman rho is not a CSV column; it follows from the identical ordering."
+    },
+    {
+      "id": "pampa-parity-2021-harvested-margin",
+      "display": "0.13% from parity",
+      "value": 0.1348,
+      "unit": "%",
+      "period": "2021",
+      "source": "docs/dados/sidra/sensitivity_ratio_planted_harvested.csv, row year=2021 biome=Pampa, column ratio_harvested",
+      "note": "ratio_harvested = 1.001348, i.e. 0.1348% above 1. This is the margin quoted on the page."
+    },
+    {
+      "id": "pampa-parity-2021-planted-margin",
+      "display": "0.18% from parity (planted)",
+      "value": 0.1849,
+      "unit": "%",
+      "period": "2021",
+      "source": "docs/dados/sidra/sensitivity_ratio_planted_harvested.csv, row year=2021 biome=Pampa, column ratio_planted",
+      "note": "ratio_planted = 1.001849, i.e. 0.1849% above 1. Derived from the published ratio; the CSV prints 1.001849."
+    },
+    {
+      "id": "caatinga-delta-2025",
+      "display": "0.311",
+      "value": 0.310951,
+      "unit": "ratio",
+      "period": "2025",
+      "source": "docs/dados/sidra/sensitivity_ratio_planted_harvested.csv, row year=2025 biome=Caatinga, column delta_abs",
+      "note": "ratio_planted 2.365633 minus ratio_harvested 2.054682."
+    },
+    {
+      "id": "caatinga-shift-2025",
+      "display": "13.14%",
+      "value": 13.144516,
+      "unit": "%",
+      "period": "2025",
+      "source": "docs/dados/sidra/sensitivity_ratio_planted_harvested.csv, row year=2025 biome=Caatinga, column delta_pct",
+      "note": "Largest planted-vs-harvested shift of any biome-year."
+    },
+    {
+      "id": "pampa-shift-2024",
+      "display": "3.18%",
+      "value": 3.184602,
+      "unit": "%",
+      "period": "2024",
+      "source": "docs/dados/sidra/sensitivity_ratio_planted_harvested.csv, row year=2024 biome=Pampa, column delta_pct",
+      "note": "Largest shift outside the Caatinga; the page rounds it to 3.2%."
+    },
+    {
+      "id": "pb-max-deviation",
+      "display": "0.0063%",
+      "value": 0.0063,
+      "unit": "%",
+      "period": "2002",
+      "source": "docs/dados/sidra/README.md, section 'Validation performed', table row 2002: delta planted = -3,420.00 ha",
+      "note": "3,420.00 ha on 54,511,629 ha. The published tolerance is 0.01% relative."
+    },
+    {
+      "id": "national-gap-2020-pct",
+      "display": "0.31%",
+      "value": 0.309366,
+      "unit": "%",
+      "period": "2020",
+      "source": "docs/dados/sidra/pam_biome_series_2000_2025.csv, row year=2020 biome=Brazil, column diff_pct",
+      "note": "diff_ha = 257,964.01, the smallest national gap in 2000-2025."
+    },
+    {
+      "id": "national-gap-2021-pct",
+      "display": "0.96%",
+      "value": 0.96057,
+      "unit": "%",
+      "period": "2021",
+      "source": "docs/dados/sidra/pam_biome_series_2000_2025.csv, row year=2021 biome=Brazil, column diff_pct",
+      "note": "Largest percentage gap of 2020-2025."
+    },
+    {
+      "id": "national-gap-2020-2025-pct",
+      "display": "0.69% accumulated",
+      "value": 0.687741,
+      "unit": "%",
+      "period": "2020-2025",
+      "source": "docs/dados/sidra/sensitivity_gap_by_year.csv, rows year=2020-2025 biome=Brazil, column gap_ha; planted totals from pam_biome_series_2000_2025.csv",
+      "note": "3,823,983 ha / 556,020,766 ha. Derived from the published rows."
+    },
+    {
+      "id": "national-gap-2021-ha",
+      "display": "830,850 ha (2021, largest relative gap)",
+      "value": 830850.0,
+      "unit": "ha",
+      "period": "2021",
+      "source": "docs/dados/sidra/sensitivity_gap_by_year.csv, row year=2021 biome=Brazil, column gap_ha",
+      "note": "The 2021 gap and the largest relative gap of 2020-2025 (0.960570% of planted area). The largest absolute gap of 2020-2025 is 869,744 ha in 2024."
+    },
+    {
+      "id": "national-gap-2024-ha",
+      "display": "869,744 ha (2024, largest absolute gap)",
+      "value": 869744.0,
+      "unit": "ha",
+      "period": "2024",
+      "source": "docs/dados/sidra/sensitivity_gap_by_year.csv, row year=2024 biome=Brazil, column gap_ha",
+      "note": "Planted 97,285,169.00 ha minus harvested 96,415,425.01 ha; the gap table rounds this to 869,744.00 ha. Largest absolute gap of 2020-2025. The largest relative gap is 0.960570% in 2021."
+    },
+    {
+      "id": "municipalities-valid",
+      "display": "about 5,500 municipalities",
+      "value": 5513,
+      "unit": "municipalities",
+      "period": "2025",
+      "source": "docs/dados/sidra/sensitivity_municipal_equality.csv, row year=2025, column n_valid",
+      "note": "Range over 2000-2025: 5,466 (2000) to 5,513 (2025); over 2020-2025: 5,497 to 5,513."
+    },
+    {
+      "id": "municipal-equal-share-min",
+      "display": "75%",
+      "value": 75.081788,
+      "unit": "% of municipalities",
+      "period": "2024",
+      "source": "docs/dados/sidra/sensitivity_municipal_equality.csv, row year=2024, column pct_municipalities",
+      "note": "Minimum of 2020-2025; the page quotes the range as 75-86%."
+    },
+    {
+      "id": "municipal-equal-share-max",
+      "display": "86%",
+      "value": 86.065126,
+      "unit": "% of municipalities",
+      "period": "2020",
+      "source": "docs/dados/sidra/sensitivity_municipal_equality.csv, row year=2020, column pct_municipalities",
+      "note": "Maximum of 2020-2025."
+    },
+    {
+      "id": "municipal-equal-area-share-min",
+      "display": "69%",
+      "value": 68.744347,
+      "unit": "% of planted area",
+      "period": "2024",
+      "source": "docs/dados/sidra/sensitivity_municipal_equality.csv, row year=2024, column pct_of_planted_area",
+      "note": "Minimum of 2020-2025; the page quotes the range as 69-89%."
+    },
+    {
+      "id": "municipal-equal-area-share-max",
+      "display": "89%",
+      "value": 89.456295,
+      "unit": "% of planted area",
+      "period": "2020",
+      "source": "docs/dados/sidra/sensitivity_municipal_equality.csv, row year=2020, column pct_of_planted_area",
+      "note": "Maximum of 2020-2025."
+    },
+    {
+      "id": "caatinga-shift-2020",
+      "display": "3.59%",
+      "value": 3.586361,
+      "unit": "%",
+      "period": "2020",
+      "source": "docs/dados/sidra/sensitivity_ratio_planted_harvested.csv, row year=2020 biome=Caatinga, column delta_pct",
+      "note": ""
+    },
+    {
+      "id": "caatinga-shift-2021",
+      "display": "7.79%",
+      "value": 7.788888,
+      "unit": "%",
+      "period": "2021",
+      "source": "docs/dados/sidra/sensitivity_ratio_planted_harvested.csv, row year=2021 biome=Caatinga, column delta_pct",
+      "note": ""
+    },
+    {
+      "id": "caatinga-shift-2022",
+      "display": "5.82%",
+      "value": 5.822703,
+      "unit": "%",
+      "period": "2022",
+      "source": "docs/dados/sidra/sensitivity_ratio_planted_harvested.csv, row year=2022 biome=Caatinga, column delta_pct",
+      "note": ""
+    },
+    {
+      "id": "caatinga-shift-2023",
+      "display": "8.13%",
+      "value": 8.130661,
+      "unit": "%",
+      "period": "2023",
+      "source": "docs/dados/sidra/sensitivity_ratio_planted_harvested.csv, row year=2023 biome=Caatinga, column delta_pct",
+      "note": ""
+    },
+    {
+      "id": "caatinga-shift-2024",
+      "display": "6.34%",
+      "value": 6.343088,
+      "unit": "%",
+      "period": "2024",
+      "source": "docs/dados/sidra/sensitivity_ratio_planted_harvested.csv, row year=2024 biome=Caatinga, column delta_pct",
+      "note": ""
+    },
+    {
+      "id": "pam-series-years",
+      "display": "2000-2025 (26 years)",
+      "value": 26,
+      "unit": "years",
+      "period": "2000-2025",
+      "source": "docs/dados/sidra/pam_biome_series_2000_2025.csv, distinct year values",
+      "note": "26 years x 7 rows (6 biomes + Brazil) = 182 data rows."
+    },
+    {
+      "id": "comparison-years",
+      "display": "2020-2025 (6 years)",
+      "value": 6,
+      "unit": "years",
+      "period": "2020-2025",
+      "source": "docs/dados/sidra/pam_mb_comparison_2020_2025.csv, distinct ano values",
+      "note": "6 years x 7 territories = 42 data rows."
+    },
+    {
+      "id": "biomes",
+      "display": "six biomes",
+      "value": 6,
+      "unit": "biomes",
+      "period": "2000-2025",
+      "source": "docs/dados/sidra/pam_biome_series_2000_2025.csv, distinct biome values excluding Brazil",
+      "note": "Amazonia, Caatinga, Cerrado, Mata Atlantica, Pampa and Pantanal."
+    },
+    {
+      "id": "tables-total",
+      "display": "9 tables",
+      "value": 9,
+      "unit": "tables",
+      "period": "2000-2025",
+      "source": "docs/dados/manifest.json, counts.datasets (col11 = 3, sidra = 6)",
+      "note": "Nine CSV tables rendered as nine pages under docs/tabelas/."
+    },
+    {
+      "id": "rows-total",
+      "display": "833 data rows",
+      "value": 833,
+      "unit": "rows",
+      "period": "2000-2025",
+      "source": "Sum of the nine CSV data-row counts listed in docs/dados/sidra/README.md, section 'Inventory'",
+      "note": "18 + 126 + 33 + 182 + 42 + 182 + 182 + 42 + 26 = 833; header rows excluded."
+    },
+    {
+      "id": "metadata-files",
+      "display": "6 metadata files",
+      "value": 6,
+      "unit": "JSON files",
+      "period": "2020-2025",
+      "source": "docs/index.html, section 'Data' > 'Metadata files (JSON)' (six links into docs/dados/col11/)",
+      "note": "The six JSON files under docs/dados/col11/: areas_biomas_mascara, contagens_fase2_4326, contagens_fase4_albers, contagens_por_bioma, overviews_info and residuos_cobertura_biomas."
+    },
+    {
+      "id": "figures",
+      "display": "2 figures",
+      "value": 2,
+      "unit": "figures",
+      "period": "2020-2025",
+      "source": "docs/index.html, section 'Figures' (Figure 2 and Figure 3); docs/dados/manifest.json counts.datasets.figures = 4 canonical files",
+      "note": "Each figure is published as an original PNG and a vector PDF, plus responsive PNG derivatives that are not counted as separate figures."
+    },
+    {
+      "id": "table-areas-lavouras-size",
+      "display": "18 rows x 6 columns",
+      "value": 18,
+      "unit": "rows",
+      "period": "2020-2025",
+      "source": "docs/dados/col11/areas_lavouras_2020_2025.csv, data rows; header ano,classe_id,classe_nome,pixels,area_ha,area_km2",
+      "note": "6 years x 3 records (classes 19, 36 and total); 6 columns."
+    },
+    {
+      "id": "table-areas-por-bioma-size",
+      "display": "126 rows x 7 columns",
+      "value": 126,
+      "unit": "rows",
+      "period": "2020-2025",
+      "source": "docs/dados/col11/areas_por_bioma_2020_2025.csv, data rows; header ano,bioma,classe_id,classe_nome,pixels,area_ha,area_km2",
+      "note": "6 years x 7 slices (6 biomes + Brasil) x 3 records; 7 columns."
+    },
+    {
+      "id": "table-classes-size",
+      "display": "33 rows x 8 columns",
+      "value": 33,
+      "unit": "rows",
+      "period": "2020-2025",
+      "source": "docs/dados/col11/classes_col11.csv, data rows; header codigo,nome,hex,status,fora_legenda_classica,cor_oficial,observado_nos_rasteres,observacao",
+      "note": "33 source codes observed in the rasters; 8 columns."
+    },
+    {
+      "id": "table-pam-biome-series-size",
+      "display": "182 rows x 8 columns",
+      "value": 182,
+      "unit": "rows",
+      "period": "2000-2025",
+      "source": "docs/dados/sidra/pam_biome_series_2000_2025.csv, data rows; header year,biome,planted_ha,harvested_ha,planted_mha,harvested_mha,diff_mha,diff_pct",
+      "note": "26 years x 7 rows (6 biomes + Brazil); 8 columns."
+    },
+    {
+      "id": "table-pam-mb-comparison-size",
+      "display": "42 rows x 10 columns",
+      "value": 42,
+      "unit": "rows",
+      "period": "2020-2025",
+      "source": "docs/dados/sidra/pam_mb_comparison_2020_2025.csv, data rows; header ano,bioma,pam_plantada_ha,pam_colhida_ha,mb_total_ha,razao_plantada_mb,razao_colhida_mb,diff_pct_plantada,indice_pam_2020,indice_mb_2020",
+      "note": "6 years x 7 territories; 10 columns."
+    },
+    {
+      "id": "table-sensitivity-series-size",
+      "display": "182 rows x 6 columns",
+      "value": 182,
+      "unit": "rows",
+      "period": "2000-2025",
+      "source": "docs/dados/sidra/sensitivity_series_by_biome.csv, data rows; header year,biome,planted_mha,harvested_mha,diff_mha,diff_pct",
+      "note": "26 years x 7 rows; 6 columns."
+    },
+    {
+      "id": "table-sensitivity-gap-size",
+      "display": "182 rows x 4 columns",
+      "value": 182,
+      "unit": "rows",
+      "period": "2000-2025",
+      "source": "docs/dados/sidra/sensitivity_gap_by_year.csv, data rows; header year,biome,gap_ha,gap_pct",
+      "note": "26 years x 7 rows; 4 columns."
+    },
+    {
+      "id": "table-sensitivity-ratio-size",
+      "display": "42 rows x 6 columns",
+      "value": 42,
+      "unit": "rows",
+      "period": "2020-2025",
+      "source": "docs/dados/sidra/sensitivity_ratio_planted_harvested.csv, data rows; header year,biome,ratio_planted,ratio_harvested,delta_abs,delta_pct",
+      "note": "6 years x 7 territories; 6 columns."
+    },
+    {
+      "id": "table-sensitivity-municipal-size",
+      "display": "26 rows x 8 columns",
+      "value": 26,
+      "unit": "rows",
+      "period": "2000-2025",
+      "source": "docs/dados/sidra/sensitivity_municipal_equality.csv, data rows; header year,n_valid,n_equal,pct_municipalities,pct_of_planted_area,sum_planted_ha,sum_harvested_ha,rel_diff_total_pct",
+      "note": "One row per year, 2000-2025; 8 columns."
+    }
+  ]
+}

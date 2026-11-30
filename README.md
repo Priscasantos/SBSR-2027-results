@@ -1,306 +1,195 @@
-# Dados processados — MapBiomas Col. 11 (2020–2025) e SIDRA/PAM (2000–2024, em preparação)
+# SBSR 2027 — supporting data
 
-Repositório público de **dados tabulares processados** usados no artigo do
-SBSR 2027 sobre lavouras e biomas brasileiros. Reúne duas famílias de dados:
+Static website and curated data package behind the SBSR 2027 article that
+compares two independent estimates of crop area in Brazil's six biomes,
+2020–2025:
 
-- **MapBiomas Coleção 11** — áreas de lavouras temporárias (classe sintética 19)
-  e perenes (classe sintética 36) no Brasil e por bioma, 2020–2025.
-- **SIDRA/PAM (IBGE)** — estatísticas anuais da produção agrícola municipal
-  agregadas por bioma, série 2000–2024, **em preparação**: os CSVs serão
-  publicados quando disponíveis no pipeline de origem.
+- **PAM/IBGE** — municipal crop statistics from SIDRA table 5457 (2000–2025),
+  allocated to biomes by **areal weighting**;
+- **MapBiomas Collection 11** — crop classes 19 (temporary) and 36 (perennial)
+  on the 30 m Brazil Albers grid (2020–2025).
 
-O site estático em `docs/` apresenta cada CSV como tabela filtrável e permite
-baixar o arquivo bruto. Os dados foram copiados do repositório de código do
-projeto (privado), sem recálculo; o código do pipeline está disponível sob
-solicitação.
+The site presents nine CSV tables as filterable pages, publishes the six JSON
+metadata files and the two article figures, and records the provenance,
+checksums and the key numbers quoted in the text. It is a **read-only snapshot**
+of data processed in the private `sidra-automation` repository; the pipeline
+code, rasters and shapefiles are not distributed here.
 
-Este repositório é um **recorte curado** dos dados processados: contém apenas
-os arquivos publicados e o site estático. Atualizações são feitas manualmente
-pelo mantenedor, copiando CSVs/JSONs e atualizando as tabelas estáticas.
+Published at <https://priscasantos.github.io/SBSR-2027-results/>.
 
-## O que não está aqui
-
-Este repositório publica **somente dados tabulares derivados**. Não fazem
-parte dele:
-
-- rasters GeoTIFF anuais, reclassificações e pirâmides de overview;
-- shapefiles, máscaras vetoriais e estilos de mapa (QML);
-- o artigo, seus arquivos-fonte, as figuras e o PDF;
-- o código do pipeline, os scripts de download e os ambientes virtuais;
-- arquivos de validação interna que contenham caminhos absolutos da máquina
-  de origem.
-
-Esses itens permanecem no repositório de código do projeto (privado,
-disponível sob solicitação) e podem ser reproduzidos a partir dos scripts do
-projeto. O site estático reflete apenas os arquivos Col. 11 e os CSVs do
-SIDRA aqui publicados.
-
-## Proveniência
-
-### MapBiomas Coleção 11
-
-- Mosaicos anuais de uso e cobertura da terra do Brasil, 2020–2025, resolução
-  de 30 m, `EPSG:4326`, classe `uint8`, NoData 0.
-- As classes de lavoura da legenda original foram agrupadas em duas classes
-  sintéticas:
-  - **19 — Lavoura Temporária**: códigos 20 (Cana), 39 (Soja), 40 (Arroz),
-    41 (Outras Lavouras Temporárias) e 62 (Algodão).
-  - **36 — Lavoura Perene**: códigos 35 (Dendê), 46 (Café), 47 (Citrus) e
-    48 (Outras Lavouras Perenes).
-- As contagens de área usam a grade equal-area **Brazil Albers
-  `EPSG:10857`**, com pixel de 30 m (900 m²). A reprojeção é feita com
-  interpolação *nearest*.
-- A máscara de biomas foi rasterizada na mesma grade: 0 = fora dos biomas;
-  1 = Amazônia; 2 = Cerrado; 3 = Caatinga; 4 = Mata Atlântica; 5 = Pantanal;
-  6 = Pampa.
-- Os limites de bioma utilizados no pipeline seguem os shapefiles de origem;
-  consulte a documentação do projeto para a fonte original.
-- Os arquivos publicados são **agregações**; os rasters de origem não são
-  distribuídos aqui.
-
-### SIDRA/PAM (IBGE)
-
-- Produção Agrícola Municipal, tabela **5457** do SIDRA/IBGE, nível municipal,
-  série 2000–2024 no pipeline de origem.
-- O método primário de agregação por bioma é a **interpolação areal** dos
-  municípios, com os pesos calculados por `peso_municipio_bioma.py` e
-  aplicados por `agrega_bioma_ponderado.py` (ADR-001).
-- A atribuição pelo centroide municipal (`predicate='within'`) é a análise de
-  **sensibilidade S-A**, não o método principal.
-- **Nesta versão não há CSVs do SIDRA publicados.** A seção será acrescentada
-  manualmente pelo mantenedor quando os arquivos estiverem disponíveis no
-  repositório de código.
-
-## Estrutura
+## Site layout
 
 ```
 .
 ├── README.md
 ├── CITATION.cff
-├── LICENSE                      # CC BY-SA 4.0 (dados)
+├── LICENSE                       # CC BY-SA 4.0 (derived data)
 ├── .gitignore
-└── docs/                        # raiz do GitHub Pages
-    ├── .nojekyll
-    ├── index.html
-    ├── licenca.html
-    ├── dados/
-    │   ├── col11/
-    │   │   ├── areas_lavouras_2020_2025.csv
-    │   │   ├── areas_por_bioma_2020_2025.csv
-    │   │   ├── classes_col11.csv
-    │   │   ├── areas_biomas_mascara.json
-    │   │   ├── contagens_fase2_4326.json
-    │   │   ├── contagens_fase4_albers.json
-    │   │   ├── contagens_por_bioma.json
-    │   │   ├── overviews_info.json
-    │   │   └── residuos_cobertura_biomas.json
-    │   └── sidra/               # criado quando houver CSVs do SIDRA
-    └── tabelas/
-        ├── areas-lavouras-2020-2025-csv.html
-        ├── areas-por-bioma-2020-2025-csv.html
-        └── classes-col11-csv.html
+├── docs/                         # GitHub Pages root
+│   ├── .nojekyll
+│   ├── index.html                # home
+│   ├── licenca.html              # licence and attribution
+│   ├── estilo.css
+│   ├── dados/
+│   │   ├── manifest.json         # 13 entries: path, rows, columns, sha256, bytes
+│   │   ├── checksums.sha256      # 19 canonical files, sha256sum -c format
+│   │   ├── key-numbers.json      # claims sheet: every number cited on the site
+│   │   ├── col11/                # 3 CSV + 6 JSON (frozen)
+│   │   └── sidra/                # 6 CSV + README.md (frozen)
+│   ├── figuras/                  # 2 PNG + 2 PDF originals, 5 responsive PNGs
+│   └── tabelas/                  # 9 table pages
+└── tools/
+    └── verify_site.py            # stdlib-only site verifier
 ```
 
-## Dicionário dos arquivos
+Eleven HTML pages: the home page, the licence page and nine table pages. The
+nine CSVs total 833 data rows. `docs/dados/sidra/README.md` is the full column
+dictionary and validation report; `docs/dados/key-numbers.json` maps each number
+quoted on the site to its file and column.
 
-### `areas_lavouras_2020_2025.csv`
+## Data sources and method
 
-**18 linhas** (6 anos × 3 registros: classes 19, 36 e total). Área nacional
-das lavouras na grade Albers.
+- **PAM/IBGE, SIDRA table 5457** — Produção Agrícola Municipal, municipal
+  level, 2000–2025. Public data.
+- **MapBiomas Collection 11** — annual 30 m land use and land cover mosaics,
+  2020–2025; crop codes aggregated into synthetic classes 19 and 36.
+- **Biome estimates** — `w_ij = a_ij / Σ_k a_ik`: each municipal PAM total is
+  split across the six biomes by the fraction of the municipality's area in
+  each biome. Weights are normalised per municipality, so the six biome values
+  of a year sum exactly to the sum of municipal totals. The `Brazil` row in
+  every table is that sum.
+- **Grid** — Brazil Albers Equal Area Conic (EPSG:10857), 30 m, 900 m² per
+  pixel; the biome mask is rasterised on the same grid.
+- The centroid assignment used by the earlier pipeline is a legacy path and is
+  **not** used in any table or figure published here.
 
-| Coluna | Tipo | Descrição |
-|---|---|---|
-| `ano` | inteiro | Ano de referência, 2020–2025. |
-| `classe_id` | inteiro ou texto | `19` = Lavoura Temporária; `36` = Lavoura Perene; `total` = soma das duas. |
-| `classe_nome` | texto | Nome legível da classe ou `Total lavouras`. |
-| `pixels` | inteiro | Número de pixels de 30 m (900 m² cada). |
-| `area_ha` | decimal | Área em hectares: `pixels × 900 / 10.000`. |
-| `area_km2` | decimal | Área em km²: `pixels × 900 / 1.000.000`. |
+## Frozen inputs — do not edit
 
-### `areas_por_bioma_2020_2025.csv`
+`docs/dados/col11/` and `docs/dados/sidra/` are **frozen, verbatim copies** of
+the processed outputs. Do not edit, reformat, re-encode or rename files in
+either directory: the checksums, the manifest and every table page depend on
+their exact bytes. This includes Portuguese headers and labels such as
+`Brasil (total)`, `ano` and `pam_plantada_ha`; the field maps on the table pages
+explain them in English rather than translating the data.
 
-**126 linhas** (6 anos × 7 recortes × 3 registros). Mesmas colunas acima, mais
-`bioma`:
+If a source file must change, replace it from the upstream pipeline, regenerate
+`checksums.sha256` and `manifest.json`, and update the affected table page and
+claims sheet. Never patch a frozen CSV by hand.
 
-| Coluna | Tipo | Descrição |
-|---|---|---|
-| `ano` | inteiro | Ano de referência, 2020–2025. |
-| `bioma` | texto | `Amazônia`, `Cerrado`, `Caatinga`, `Mata Atlântica`, `Pantanal`, `Pampa` ou `Brasil (total)`. |
-| `classe_id` | inteiro ou texto | `19`, `36` ou `total`. |
-| `classe_nome` | texto | Nome legível da classe. |
-| `pixels` | inteiro | Pixels de 30 m dentro da máscara do bioma. |
-| `area_ha` | decimal | Área em hectares. |
-| `area_km2` | decimal | Área em km². |
+## Updating the site
 
-`Brasil (total)` é a **soma dos seis biomas**, não a contagem nacional. A
-diferença para `areas_lavouras_2020_2025.csv` corresponde aos poucos pixels
-de lavoura fora da máscara de biomas e está documentada em
-`residuos_cobertura_biomas.json` (por exemplo, 311 pixels em 2025).
+The site has no build step and no runtime dependency: the HTML is static and
+every path is relative, so it works both on GitHub Pages and when opened from
+disk.
 
-### `classes_col11.csv`
+1. **Copy the new data** from the private `sidra-automation` repository into
+   `docs/dados/col11/` or `docs/dados/sidra/` (figures into `docs/figuras/`).
+2. **Update the table page** under `docs/tabelas/` if row counts or values
+   changed; the `<tbody>` is written out in full, one `<tr>` per CSV row. Update
+   the page's `resumo` line (`N rows · M columns · period`) and the
+   provenance block (row/column count and short SHA-256).
+3. **Regenerate the checksums**, from the repository root:
 
-**33 linhas**. Dicionário dos **33 códigos de origem** da Coleção 11
-observados nos rasters.
+   ```
+   LC_ALL=C bash -c '
+     sha256sum docs/dados/col11/*.csv docs/dados/col11/*.json \
+               docs/dados/sidra/*.csv \
+               docs/figuras/figC01b_razao_pam_mb.pdf \
+               docs/figuras/figC01b_razao_pam_mb.png \
+               docs/figuras/figC02b_niveis_com_gap_Mha.pdf \
+               docs/figuras/figC02b_niveis_com_gap_Mha.png \
+     | sort -k2 > docs/dados/checksums.sha256'
+   ```
 
-| Coluna | Tipo | Descrição |
-|---|---|---|
-| `codigo` | inteiro | Código da classe no MapBiomas. |
-| `nome` | texto | Nome da classe (sem acentos, como na legenda de origem). |
-| `hex` | texto | Cor da classe em hexadecimal. |
-| `status` | texto | `oficial` ou `observado_pendente_mapeamento`. |
-| `fora_legenda_classica` | texto | `sim` para códigos acima de 75, ausentes da legenda clássica. |
-| `cor_oficial` | texto | `sim` se a cor vem da paleta oficial da Coleção 11. |
-| `observado_nos_rasteres` | texto | `sim` se o código aparece nos mosaicos processados. |
-| `observacao` | texto | Nota sobre códigos pendentes (ex.: classe 91). |
+   The responsive `-400`/`-800`/`-1600` PNGs are encoder-dependent and are
+   deliberately **not** listed.
+4. **Refresh `docs/dados/manifest.json`** (path, rows, columns, `sha256`,
+   `bytes`) and `docs/dados/key-numbers.json` if any quoted number changed.
+5. **Run the verifier** (below) and fix every error before publishing.
 
-O arquivo lista os **33 códigos de origem** observados nos rasters. As
-classes **19** (Lavoura Temporária) e **36** (Lavoura Perene) usadas nas áreas
-**não estão neste dicionário**: são classes sintéticas, criadas pela
-reclassificação que agrupa nove códigos de lavoura da legenda original
-(20, 39, 40, 41 e 62 → 19; 35, 46, 47 e 48 → 36). As demais linhas servem de
-contexto e auditoria da legenda.
+`docs/dados/manifest.json` and the table HTML were produced by the private
+builders `build_package.py` / `gen_docs.py`; those scripts are not part of this
+repository, so steps 2–4 are manual here.
 
-### Arquivos auxiliares (JSON)
+## Verifying the site
 
-#### `contagens_fase2_4326.json`
+Python 3.10+ is enough; `tools/verify_site.py` uses the standard library only.
 
-Contagens de controle feitas nos rasters ainda em `EPSG:4326`, por ano:
+```
+python3 tools/verify_site.py --strict
+```
 
-| Campo | Descrição |
+Expected output:
+
+```
+OK pages=11 tables=9 rows=833 manifest=13 checksums=19 lang=en errors=0
+```
+
+Individual modes can be combined, and each exits non-zero on failure:
+
+| Flag | What it checks |
 |---|---|
-| `ano` | Ano de referência. |
-| `total_px` | Total de pixels da grade. |
-| `nodata_px` | Pixels NoData. |
-| `px19`, `px36` | Pixels das classes 19 e 36 após a reclassificação. |
-| `pct_nodata` | Percentual de NoData na grade. |
-| `soma_9_codigos_fonte` | Soma dos nove códigos de lavoura da legenda original; equivale a `px19 + px36`. |
-| `segundos` | Tempo de processamento da etapa, em segundos. |
+| `--links` | every relative `href`/`src`/`srcset` resolves; `#fragment` targets exist |
+| `--lang` | every page is `lang="en"`; no Portuguese residue outside table cells, `<code>` and the biome/source allowlist |
+| `--tables` | `<caption>`, `th scope` and `<tbody>` row count against the linked CSV, for all nine table pages |
+| `--manifest` | manifest parses; every path exists; `sha256` and `bytes` match |
+| `--checksums` | `checksums.sha256` covers and verifies the 19 canonical files |
+| `--a11y` | one `<h1>`, `alt`/`width`/`height` on images, `label for` targets, `aria-live` on the filter counter |
 
-Essas contagens são anteriores à reprojeção e podem diferir levemente das
-contagens Albers usadas nas áreas.
+The checksum file can also be checked directly:
 
-#### `contagens_fase4_albers.json`
+```
+sha256sum -c docs/dados/checksums.sha256
+```
 
-Contagens nacionais na grade Albers, por ano:
+and the claims sheet is valid JSON:
 
-| Campo | Descrição |
-|---|---|
-| `"19"`, `"36"` | Pixels de cada classe. São a base de `areas_lavouras_2020_2025.csv`. |
-| `mtime_ns` | Mtime do raster Albers de origem, em nanossegundos desde a época Unix. |
-| `size` | Tamanho do raster Albers de origem, em bytes. |
+```
+python3 -c "import json;d=json.load(open('docs/dados/key-numbers.json'));print(len(d['numbers']))"
+```
 
-`mtime_ns` e `size` são controles de build, não variáveis científicas. Os
-rasters não são publicados neste repositório.
+## GitHub Pages
 
-#### `contagens_por_bioma.json`
+Pages serves this repository from the **`main` branch, `/docs` folder**. The
+`docs/.nojekyll` file is present so that files and directories beginning with
+an underscore are served as-is. No GitHub Actions workflow is involved: pushing
+to `main` publishes `docs/` directly.
 
-Objeto por ano com uma lista de **7 pares** `[pixels_classe_19,
-pixels_classe_36]`. A posição na lista segue os códigos da máscara:
+## Licence and attribution
 
-| Índice | Recorte |
-|---|---|
-| 0 | Fora dos biomas |
-| 1 | Amazônia |
-| 2 | Cerrado |
-| 3 | Caatinga |
-| 4 | Mata Atlântica |
-| 5 | Pantanal |
-| 6 | Pampa |
+- **Derived data** under `docs/dados/` — [CC BY-SA
+  4.0](https://creativecommons.org/licenses/by-sa/4.0/). See `LICENSE`.
+- **MapBiomas Collection 11** — source data under the Collection 11 terms
+  (<https://mapbiomas.org>); this derivative work is distributed under CC BY-SA
+  4.0 and neither alters nor relicenses those terms.
+- **SIDRA/PAM (IBGE)** — public data; attribution: “IBGE — Produção Agrícola
+  Municipal (PAM), SIDRA table 5457”
+  (<https://sidra.ibge.gov.br/tabela/5457>).
+- **Biome boundaries** — as used by the pipeline; see the project documentation
+  for the original source.
 
-#### `areas_biomas_mascara.json`
+When reusing, cite the original source of each dataset as well and state the
+transformations applied: crop-class reclassification, areal weighting to biomes
+and the time window.
 
-Área da máscara de biomas na grade Albers:
+## Citation
 
-| Campo | Descrição |
-|---|---|
-| `pixels_total_grade` | Total de pixels da grade. |
-| `pixels_nao_bioma` | Pixels fora dos seis biomas. |
-| `biomas` | Objeto com chaves `"1"` a `"6"`. Cada item traz `bioma`, `pixels`, `area_km2`, `oficial_km2` e `delta_pct`. |
-
-`delta_pct` compara a área rasterizada com a área oficial aproximada do IBGE:
-`100 × (area_km2 − oficial_km2) / oficial_km2`. A diferença esperada vem da
-generalização das bordas dos shapefiles, não das lavouras.
-
-No **Pampa**, a máscara segue o shapefile de origem (~193.947 km²) e difere
-cerca de **9,9%** da constante oficial do IBGE (176.496 km²;
-`delta_pct` = 9,888%). A diferença é da borda do shapefile de origem, **não**
-de erro de rasterização ou de cópia.
-
-#### `residuos_cobertura_biomas.json`
-
-Checagem de cobertura, por ano e classe (`"19"` e `"36"`):
-
-| Campo | Descrição |
-|---|---|
-| `nacional` | Contagem nacional na grade Albers. |
-| `soma_biomas` | Soma das contagens dos seis biomas. |
-| `fora_biomas_px` | Pixels de lavoura fora da máscara de biomas. |
-| `residuo_px` | `nacional − soma_biomas` (igual a `fora_biomas_px` nos dados atuais). |
-| `residuo_pct` | Resíduo em percentual: `100 × residuo_px / nacional`. |
-
-Os resíduos são inferiores a 0,0001% e **não são ajustados** nos CSVs.
-
-#### `overviews_info.json`
-
-Metadados das pirâmides internas dos rasters reclassificados (que não são
-publicados aqui):
-
-| Campo | Descrição |
-|---|---|
-| `niveis_solicitados` | Níveis de overview solicitados: 2, 4, 8, 16, 32, 64 e 128. |
-| `resampling` | Método de reamostragem (`nearest`). |
-| `compressao` | Compressão usada (`DEFLATE`). |
-| `arquivos` | Objeto por nome de arquivo com `niveis`, `menor_overview_px`, `shape_base`, `crs` e `unique_amostra_overview2`. |
-
-Em `menor_overview_px`, a ordem é **[largura, altura]**; em `shape_base`, a
-ordem é **[altura, largura]** da grade base. `unique_amostra_overview2` lista
-as classes encontradas em uma amostra do overview de nível 2.
-
-## Atualização
-
-Este repositório é um snapshot curado dos dados publicados. Atualizações
-são feitas manualmente pelo mantenedor: copiar os CSVs/JSONs para
-`docs/dados/` e atualizar as tabelas HTML e os totais de `docs/index.html`.
-
-Para publicar no GitHub Pages, aponte a fonte para o branch `main` e a pasta
-`/docs` (o `.nojekyll` já está incluído). O site também funciona aberto
-diretamente do disco, pois todos os caminhos são relativos.
-
-## Licença e atribuição
-
-- **Dados derivados** (`docs/dados/`): [CC BY-SA
-  4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br). Consulte
-  `LICENSE`.
-- **MapBiomas Coleção 11**: dados de origem conforme os termos da Coleção 11
-  do MapBiomas (consultar <https://mapbiomas.org>); esta obra derivada é
-  CC BY-SA 4.0. Atribuição: “MapBiomas — Coleção 11 do Mapeamento Anual de
-  Cobertura e Uso da Terra do Brasil”.
-- **Limites de bioma**: limites utilizados no pipeline; consulte a
-  documentação do projeto para a fonte original.
-- **SIDRA/PAM (IBGE)**: dados públicos. Atribuição: “IBGE — Produção Agrícola
-  Municipal (PAM), SIDRA tabela 5457”. Site:
-  <https://sidra.ibge.gov.br/tabela/5457>.
-
-Ao reutilizar, cite também a fonte original de cada conjunto e indique as
-transformações feitas (reclassificação das lavouras, agregação por bioma e
-recorte temporal).
-
-## Citação
-
-O arquivo `CITATION.cff` está pronto para o GitHub. Versão BibTeX:
+`CITATION.cff` is ready for GitHub's “Cite this repository” button. BibTeX:
 
 ```bibtex
-@dataset{santos2026dados,
-  author       = {Santos, Priscilla Azevedo dos and Adami, Marcos and Silva, Igor Leite da},
-  title        = {Dados processados — MapBiomas Coleção 11 (2020–2025) e SIDRA/PAM (2000–2024, em preparação)},
-  year         = {2026},
-  publisher    = {GitHub},
-  url          = {https://github.com/Priscasantos/sbsr-2027-results},
-  license      = {CC-BY-SA-4.0},
-  note         = {Dados tabulares derivados do MapBiomas Coleção 11; SIDRA/PAM em preparação}
+@dataset{santos2026pam,
+  author    = {Azevedo dos Santos, Priscilla and Adami, Marcos and Silva, Igor Leite da},
+  title     = {PAM/IBGE and MapBiomas crop area by Brazilian biome, 2020-2025:
+               supporting data for SBSR 2027},
+  year      = {2026},
+  version   = {1.1.0},
+  publisher = {GitHub},
+  url       = {https://priscasantos.github.io/SBSR-2027-results/},
+  license   = {CC-BY-SA-4.0}
 }
 ```
 
-## Contato
+## Contact
 
-Priscilla Azevedo dos Santos — GitHub: [@Priscasantos](https://github.com/Priscasantos)
+Priscilla Azevedo dos Santos — GitHub:
+[@Priscasantos](https://github.com/Priscasantos)
