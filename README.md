@@ -169,17 +169,18 @@ When reusing, cite the original source of each dataset as well and state the
 transformations applied: crop-class reclassification, areal weighting to biomes
 and the time window.
 
-## Citation
+## How to Cite
 
-`CITATION.cff` is ready for GitHub's “Cite this repository” button. Suggested
-citation:
+`CITATION.cff` is ready for GitHub's “Cite this repository” button. Cite the
+package as:
 
-Santos, P. A. dos; Adami, M.; Silva, I. L. da. IBGE's PAM and MapBiomas
-agriculture area comparison across Brazilian biomes: 2020–2025 time series.
-2026. Dataset and figures, CC BY-SA 4.0.
-<https://priscasantos.github.io/SBSR-2027-results/>. From article:
-“Agricultural area estimates in Brazil: A comparison between national census
-and remote sensing statistics at biome level”. São Paulo, Brazil.
+Santos, P. A. dos; Adami, M.; Silva, I. L. (2026). IBGE's PAM and MapBiomas
+agriculture area comparison across Brazilian biomes: 2020–2025 time series
+[Dataset]. Supporting information for SBSR 2027, from article: “Agricultural
+area estimates in Brazil: A comparison between national census and remote
+sensing statistics at biome level”. São Paulo, Brazil.
+[https://priscasantos.github.io/SBSR-2027-results/](https://priscasantos.github.io/SBSR-2027-results/)
+[CC BY-SA 4.0 license].
 
 BibTeX:
 
@@ -191,7 +192,8 @@ BibTeX:
   version   = {1.1.2},
   publisher = {GitHub},
   url       = {https://priscasantos.github.io/SBSR-2027-results/},
-  license   = {CC-BY-SA-4.0}
+  license   = {CC-BY-SA-4.0},
+  note      = {[Dataset]. From the article: Agricultural area estimates in Brazil: A comparison between national census and remote sensing statistics at biome level}
 }
 ```
 
