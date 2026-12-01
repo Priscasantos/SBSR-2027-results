@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SBSR 2027 — IBGE's PAM and MapBiomas agriculture area comparison across Brazilian biomes: 2020–2025 time series</title>
+<title>SBSR 2027 · IBGE's PAM and MapBiomas agriculture area comparison across Brazilian biomes: 2020–2025 time series</title>
 <meta name="description" content="Crop-area estimates for Brazil's six biomes, 2020–2025: PAM/IBGE municipal statistics allocated by areal weighting, compared with MapBiomas Collection 11 crop classes, with tables, metadata and twelve figures, including the paper's three figures.">
 <link rel="stylesheet" href="estilo.css">
 <meta property="og:type" content="website">
@@ -57,14 +57,14 @@
   <div class="container">
     <h2>What this is</h2>
     <p>The paper asks one question: how far apart are two independent estimates
-    of crop area for Brazil's six biomes — Amazônia, Cerrado, Caatinga, Mata
-    Atlântica, Pampa and Pantanal — over 2020–2025? The PAM side comes from
+    of crop area for Brazil's six biomes (Amazônia, Cerrado, Caatinga, Mata
+    Atlântica, Pampa and Pantanal) over 2020–2025? The PAM side comes from
     SIDRA tables (5457, 1612, 1613), the IBGE municipal agricultural survey; the
     MapBiomas side from Collection 11 crop classes 19 and 36.</p>
     <p>Municipal PAM totals are allocated to biomes by <strong>areal
     weighting</strong>: each municipality's total is split in proportion to how
     much of the municipality's area falls in each biome. The earlier centroid
-    assignment — one biome per municipality, taken from the municipal centroid —
+    assignment, one biome per municipality taken from the municipal centroid,
     is a legacy path and is not used in any table or figure published here.</p>
 
     <div class="figuras">
@@ -95,7 +95,7 @@
     statistic: a municipality that grows two crops on the same field in the same
     year contributes both areas. MapBiomas classifies each 30 m pixel once a
     year, so that same field is one crop area, counted once. Different counting
-    units — and different rules for what counts as a crop — are why
+    units, and different rules for what counts as a crop, are why
     PAM/MapBiomas ratios sit above 1 in most biome-years. That is the pattern the
     paper analyzes, not a discrepancy to be corrected.</p>
   </div>
@@ -108,7 +108,7 @@
     away. Every page reports its row and column count; the CSV header keeps the
     original field names.</p>
 
-    <h3>PAM/IBGE (SIDRA) — 6 tables</h3>
+    <h3>PAM/IBGE (SIDRA): 6 tables</h3>
     <p>Municipal crop statistics for 2000–2025, allocated to the six biomes by
     areal weighting. The comparison against MapBiomas and the ratio table cover
     2020–2025.</p>
@@ -162,8 +162,8 @@
 
       <article class="cartao">
         <h3><a href="tabelas/sensitivity-ratio-planted-harvested-csv.html">Ratio sensitivity: planted vs harvested</a></h3>
-        <p>The PAM/MapBiomas ratio computed twice — with planted and with
-        harvested area — plus the shift between the two, 2020–2025.</p>
+        <p>The PAM/MapBiomas ratio computed twice, with planted and with
+        harvested area, plus the shift between the two, 2020–2025.</p>
         <p class="cartao-meta">42 rows · 6 columns · 2020–2025</p>
         <div class="acoes">
           <a class="botao" href="tabelas/sensitivity-ratio-planted-harvested-csv.html">View table</a>
@@ -184,9 +184,9 @@
       </article>
 
     </div>
-    <h3>MapBiomas Collection 11 — 3 tables and 6 metadata files</h3>
-    <p>Crop classes 19 (temporary) and 36 (perennial) — synthetic classes that
-    group nine crop codes of the original legend — measured on the 30 m Brazil
+    <h3>MapBiomas Collection 11: 3 tables and 6 metadata files</h3>
+    <p>Crop classes 19 (temporary) and 36 (perennial), synthetic classes that
+    group nine crop codes of the original legend, measured on the 30 m Brazil
     Albers grid (EPSG:10857), 2020–2025.</p>
 
     <div class="cartoes">
@@ -280,7 +280,7 @@
 <section id="figures">
   <div class="container">
     <h2>Figures</h2>
-    <p>Figures 1–3 appear in the SBSR 2027 paper — Figure 1 is the methodology
+    <p>Figures 1–3 appear in the SBSR 2027 paper: Figure 1 is the methodology
     flowchart and Figures 2 and 3 are the results figures. Figures 4–12 are
     supplementary figures published for reuse: Figures 4–8 are shown here,
     and Figures 9–12 sit in the sensitivity section. Every figure is served as
@@ -397,7 +397,7 @@
             sizes="(max-width: 1160px) calc(100vw - 72px), 1088px">
           <img src="figuras/fig07_comparison_index-1600.png" width="1600" height="945"
             loading="lazy" decoding="async"
-            alt="Six small-multiple panels showing two indices (2020 = 100) from 2020 to 2025 — one for PAM planted area and one for MapBiomas crop area — with the 2025 value labelled for each series.">
+            alt="Six small-multiple panels showing two indices (2020 = 100) from 2020 to 2025, one for PAM planted area and one for MapBiomas crop area, with the 2025 value labelled for each series.">
         </picture>
         <figcaption><strong>Figure 7.</strong> PAM planted-area and MapBiomas
         crop-area indices by biome, 2020–2025, with 2020 = 100; the 2025
@@ -508,7 +508,7 @@
             <th scope="row">Pampa parity</th>
             <td>Crosses 1:1 in 2021; planted ratio 1.002, harvested 1.001</td>
             <td>The only biome whose ratio passes through parity keeps that
-            behavior with either variable — 0.18% and 0.13% away from 1.</td>
+            behavior with either variable: 0.18% and 0.13% away from 1.</td>
           </tr>
           <tr>
             <th scope="row">Largest deviation</th>
@@ -546,7 +546,7 @@
       the largest planted-vs-harvested shift of any biome in every year of the
       comparison: 3.59% (2020), 7.79% (2021), 5.82% (2022), 8.13% (2023), 6.34%
       (2024) and 13.14% (2025). Because the Caatinga holds a small share of the
-      national crop area, the national figure stays near 0.7% — the tables show
+      national crop area, the national figure stays near 0.7%: the tables show
       the effect where it actually sits, at biome level.</p>
     </div>
 
@@ -598,7 +598,7 @@
     <p><strong>Grid.</strong> EPSG:10857 (Brazil Albers Equal Area Conic), 30 m,
     900 m² per pixel; the biome mask is rasterised on the same grid.</p>
     <p><strong>Units.</strong> Hectares, Mha (10⁶ ha) and percentages. Ratios are
-    fractional — PAM area divided by MapBiomas area — not percentages.</p>
+    fractional (PAM area divided by MapBiomas area), not percentages.</p>
     <p><strong>Consolidated.</strong> 30 November 2026. Column definitions,
     provenance and the full validation table are in
     <a href="dados/sidra/README.md">dados/sidra/README.md</a>.</p>
@@ -609,8 +609,8 @@
   <div class="container">
     <h2>Scope</h2>
     <p>This site publishes the paper's tabular results (nine CSVs), their JSON
-    metadata (six files) and twelve figures — the paper's three figures (1–3)
-    and nine supplementary figures — plus the pages that display them. Not
+    metadata (six files) and twelve figures: the paper's three figures (1–3)
+    and nine supplementary figures, plus the pages that display them. Not
     published here: rasters, shapefiles, the manuscript and the pipeline code,
     which are available on request.</p>
   </div>
@@ -619,8 +619,8 @@
 <section id="license">
   <div class="container">
     <h2>License and citation</h2>
-    <p>MapBiomas-derived tables — the PAM vs MapBiomas comparison and the
-    planted/harvested ratio table — and Figures 2, 3, 5–8 and 11 are a
+    <p>MapBiomas-derived tables (the PAM vs MapBiomas comparison and the
+    planted/harvested ratio table) and Figures 2, 3, 5–8 and 11 are a
     derivative of Collection 11 and are distributed under
     <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>.
     SIDRA/PAM data are public. Reuse must attribute MapBiomas and IBGE/SIDRA.</p>

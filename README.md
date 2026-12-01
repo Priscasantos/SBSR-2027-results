@@ -1,17 +1,17 @@
-# SBSR 2027 — supporting data
+# SBSR 2027 · supporting data
 
 Static website and curated data package behind the SBSR 2027 article that
 compares two independent estimates of crop area in Brazil's six biomes,
 2020–2025:
 
-- **PAM/IBGE** — municipal crop statistics from SIDRA/PAM (2000–2025),
+- **PAM/IBGE**: municipal crop statistics from SIDRA/PAM (2000–2025),
   allocated to biomes by **areal weighting**;
-- **MapBiomas Collection 11** — crop classes 19 (temporary) and 36 (perennial)
+- **MapBiomas Collection 11**: crop classes 19 (temporary) and 36 (perennial)
   on the 30 m Brazil Albers grid (2020–2025).
 
 The site presents nine CSV tables as filterable pages, publishes the six JSON
-metadata files and twelve figures — the paper's three figures (1–3) and nine
-supplementary figures — and records the provenance, checksums and the key
+metadata files and twelve figures (the paper's three figures 1–3 and nine
+supplementary figures), and records the provenance, checksums and the key
 numbers quoted in the text. It is a **read-only snapshot** of data processed in
 the private `sidra-automation` repository; the pipeline code, rasters and
 shapefiles are not distributed here.
@@ -50,21 +50,21 @@ quoted on the site to its file and column.
 
 ## Data sources and method
 
-- **PAM/IBGE (SIDRA)** — Produção Agrícola Municipal, municipal
+- **PAM/IBGE (SIDRA)**: Produção Agrícola Municipal, municipal
   level, 2000–2025. Public data.
-- **MapBiomas Collection 11** — annual 30 m land use and land cover mosaics,
+- **MapBiomas Collection 11**: annual 30 m land use and land cover mosaics,
   2020–2025; crop codes aggregated into synthetic classes 19 and 36.
-- **Biome estimates** — `w_ij = a_ij / Σ_k a_ik`: each municipal PAM total is
+- **Biome estimates**: `w_ij = a_ij / Σ_k a_ik`, each municipal PAM total is
   split across the six biomes by the fraction of the municipality's area in
   each biome. Weights are normalised per municipality, so the six biome values
   of a year sum exactly to the sum of municipal totals. The `Brazil` row in
   every table is that sum.
-- **Grid** — Brazil Albers Equal Area Conic (EPSG:10857), 30 m, 900 m² per
+- **Grid**: Brazil Albers Equal Area Conic (EPSG:10857), 30 m, 900 m² per
   pixel; the biome mask is rasterised on the same grid.
 - The centroid assignment used by the earlier pipeline is a legacy path and is
   **not** used in any table or figure published here.
 
-## Frozen inputs — do not edit
+## Frozen inputs: do not edit
 
 `docs/dados/col11/` and `docs/dados/sidra/` are **frozen, verbatim copies** of
 the processed outputs. Do not edit, reformat, re-encode or rename files in
@@ -155,14 +155,14 @@ to `main` publishes `docs/` directly.
 
 ## Licence and attribution
 
-- **Derived data** under `docs/dados/` — [CC BY-SA
+- **Derived data** under `docs/dados/`: [CC BY-SA
   4.0](https://creativecommons.org/licenses/by-sa/4.0/). See `LICENSE`.
-- **MapBiomas Collection 11** — source data under the Collection 11 terms
+- **MapBiomas Collection 11**: source data under the Collection 11 terms
   (<https://mapbiomas.org>); this derivative work is distributed under CC BY-SA
   4.0 and neither alters nor relicenses those terms.
-- **SIDRA/PAM (IBGE)** — public data; attribution: “IBGE — Produção Agrícola
+- **SIDRA/PAM (IBGE)**: public data; attribution: “IBGE, Produção Agrícola
   Municipal (PAM)” (<https://sidra.ibge.gov.br/tabela/5457>).
-- **Biome boundaries** — as used by the pipeline; see the project documentation
+- **Biome boundaries**: as used by the pipeline; see the project documentation
   for the original source.
 
 When reusing, cite the original source of each dataset as well and state the
@@ -199,5 +199,5 @@ BibTeX:
 
 ## Contact
 
-Priscilla Azevedo dos Santos — GitHub:
+Priscilla Azevedo dos Santos on GitHub:
 [@Priscasantos](https://github.com/Priscasantos)
