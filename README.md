@@ -4,7 +4,7 @@ Static website and curated data package behind the SBSR 2027 article that
 compares two independent estimates of crop area in Brazil's six biomes,
 2020–2025:
 
-- **PAM/IBGE** — municipal crop statistics from SIDRA table 5457 (2000–2025),
+- **PAM/IBGE** — municipal crop statistics from SIDRA/PAM (2000–2025),
   allocated to biomes by **areal weighting**;
 - **MapBiomas Collection 11** — crop classes 19 (temporary) and 36 (perennial)
   on the 30 m Brazil Albers grid (2020–2025).
@@ -50,7 +50,7 @@ quoted on the site to its file and column.
 
 ## Data sources and method
 
-- **PAM/IBGE, SIDRA table 5457** — Produção Agrícola Municipal, municipal
+- **PAM/IBGE (SIDRA)** — Produção Agrícola Municipal, municipal
   level, 2000–2025. Public data.
 - **MapBiomas Collection 11** — annual 30 m land use and land cover mosaics,
   2020–2025; crop codes aggregated into synthetic classes 19 and 36.
@@ -161,8 +161,7 @@ to `main` publishes `docs/` directly.
   (<https://mapbiomas.org>); this derivative work is distributed under CC BY-SA
   4.0 and neither alters nor relicenses those terms.
 - **SIDRA/PAM (IBGE)** — public data; attribution: “IBGE — Produção Agrícola
-  Municipal (PAM), SIDRA table 5457”
-  (<https://sidra.ibge.gov.br/tabela/5457>).
+  Municipal (PAM)” (<https://sidra.ibge.gov.br/tabela/5457>).
 - **Biome boundaries** — as used by the pipeline; see the project documentation
   for the original source.
 
@@ -176,8 +175,8 @@ and the time window.
 citation:
 
 Santos, P. A. dos; Adami, M.; Silva, I. L. da. IBGE's PAM and MapBiomas
-agriculture area comparison by Brazilian biome, 2020–2025: supporting data for
-SBSR 2027. 2026. Dataset and figures, CC BY-SA 4.0.
+agriculture area comparison across Brazilian biomes: 2020–2025 time series.
+2026. Dataset and figures, CC BY-SA 4.0.
 <https://priscasantos.github.io/SBSR-2027-results/>. From article:
 “Agricultural area estimates in Brazil: A comparison between national census
 and remote sensing statistics at biome level”. São Paulo, Brazil.
@@ -187,10 +186,9 @@ BibTeX:
 ```bibtex
 @dataset{santos2026pam,
   author    = {Azevedo dos Santos, Priscilla and Adami, Marcos and Silva, Igor Leite da},
-  title     = {IBGE's PAM and MapBiomas agriculture area comparison by Brazilian
-               biome, 2020–2025: supporting data for SBSR 2027},
+  title     = {IBGE's PAM and MapBiomas agriculture area comparison across Brazilian biomes: 2020–2025 time series},
   year      = {2026},
-  version   = {1.1.1},
+  version   = {1.1.2},
   publisher = {GitHub},
   url       = {https://priscasantos.github.io/SBSR-2027-results/},
   license   = {CC-BY-SA-4.0}

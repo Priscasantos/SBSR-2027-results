@@ -876,7 +876,7 @@
       "rows": null,
       "columns": null,
       "period": "2000-2025",
-      "method": "Matplotlib chart produced by graphics_SBSR_2027/sensibilidade/scripts/gerar_figuras_site.py from municipal_equality_by_year.csv (SIDRA table 5457 municipal parity).",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/sensibilidade/scripts/gerar_figuras_site.py from municipal_equality_by_year.csv (SIDRA/PAM municipal parity).",
       "license": "CC BY-SA 4.0",
       "source": [
         "graphics_SBSR_2027/sensibilidade/figuras/figS04_municipal_equality.png"
@@ -920,7 +920,7 @@
       "rows": null,
       "columns": null,
       "period": "2000-2025",
-      "method": "Matplotlib chart produced by graphics_SBSR_2027/sensibilidade/scripts/gerar_figuras_site.py from municipal_equality_by_year.csv (SIDRA table 5457 municipal parity).",
+      "method": "Matplotlib chart produced by graphics_SBSR_2027/sensibilidade/scripts/gerar_figuras_site.py from municipal_equality_by_year.csv (SIDRA/PAM municipal parity).",
       "license": "CC BY-SA 4.0",
       "source": [
         "graphics_SBSR_2027/sensibilidade/figuras/figS04_municipal_equality.pdf"

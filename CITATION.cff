@@ -1,16 +1,16 @@
 cff-version: 1.2.0
 message: "If you reuse these data or figures, please cite this dataset."
 type: dataset
-title: "IBGE's PAM and MapBiomas agriculture area comparison by Brazilian biome, 2020–2025: supporting data for SBSR 2027"
-version: 1.1.1
+title: "IBGE's PAM and MapBiomas agriculture area comparison across Brazilian biomes: 2020–2025 time series"
+version: 1.1.2
 abstract: >-
   Tabular results and figures behind the SBSR 2027 article comparing two
   independent estimates of crop area in Brazil's six biomes, 2020-2025:
-  municipal PAM/IBGE statistics (SIDRA table 5457) allocated to biomes by
-  areal weighting, and MapBiomas Collection 11 crop classes 19 (temporary)
-  and 36 (perennial), together with the planted-versus-harvested sensitivity
-  analysis covering 2000-2025. The package publishes nine CSV tables, six
-  JSON metadata files and two figures, with checksums and a claims sheet.
+  municipal PAM/IBGE statistics allocated to biomes by areal weighting, and
+  MapBiomas Collection 11 crop classes 19 (temporary) and 36 (perennial),
+  together with the planted-versus-harvested sensitivity analysis covering
+  2000-2025. The package publishes nine CSV tables, six JSON metadata files
+  and two figures, with checksums and a claims sheet.
 authors:
   - family-names: "Azevedo dos Santos"
     given-names: "Priscilla"
